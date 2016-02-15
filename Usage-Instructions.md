@@ -28,14 +28,17 @@ An algorithm is the analysis you want to run, similar to an equation. The soluti
 
 1. Give the algorithm a name, description, and tags (optional)
  * This is for your own organization
+2. Submit algorithm
 
 An implementation is the code necessary to run the specified algorithm.
 
-1. Give the implementation a name, description, and tags (optional)
-2. Include a setup shell script, which will be run before the executable and used to setup the runtime environment
+1. Give the implementation a name and associated algorithm
+2. Provide a link to the code on the SQUID proxy 
+ * See HTC's instructions for putting files on [SQUID](http://chtc.cs.wisc.edu/file-avail-squid.shtml) 
+3. Include a setup shell script, which will be run before the executable and used to setup the runtime environment
  * Can be used to move files around from the untarred source 
  * Can be used to setup environment variables
-3. Add a path to the executable file that will be used 
+4. Add a path to the executable file that will be used 
  * This should be the path the executable in the code structure you submitted
 
 ## Creating a Data Collection and Data Set <br />
