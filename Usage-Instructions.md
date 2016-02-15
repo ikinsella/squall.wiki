@@ -1,3 +1,5 @@
+This page provides instructions on how to use Squall to create HTCondor batches, and how to setup Squall on your machine. 
+
 # Running Squall Locally*
 1. From the command line clone the repository 
 <br />`git clone https://github.com/ikinsella/squall.git`
@@ -36,7 +38,7 @@ An implementation is the code necessary to run the specified algorithm.
 
 1. Give the implementation a name and associated algorithm
 2. Provide a link to the code on the SQUID proxy 
- * See HTC's instructions for putting files on [SQUID](http://chtc.cs.wisc.edu/file-avail-squid.shtml) 
+ * See HTC's instructions for putting files on [SQUID](http://chtc.cs.wisc.edu/file-avail-squid.shtml){:target="_blank"} 
  * This URL should be to a tar.gz file, which will be untarred later by Squall
 3. Include a setup shell script, which will be run before the executable and used to setup the runtime environment
  * Can be used to move files around from the untarred source 
@@ -44,9 +46,9 @@ An implementation is the code necessary to run the specified algorithm.
 4. Add a path to the executable file that will be used 
  * If you are using MATLAB code, an example of the executable would be the compiled MATLAB code. Which must be compiled before submitting it to Squall. In this scenario, one of your URLs would be to runtime environment for this code. 
  * This should be the path the executable in the code structure you submitted
- * HTC's instructions for [MATLAB jobs](http://chtc.cs.wisc.edu/matlab-jobs.shtml)
- * HTC's instructions for [R jobs](http://chtc.cs.wisc.edu/MATLABandR.shtml)
- * HTC's instructions for [Python jobs](http://chtc.cs.wisc.edu/python-jobs.shtml)
+ * HTC's instructions for [MATLAB jobs](http://chtc.cs.wisc.edu/matlab-jobs.shtml){:target="_blank"} 
+ * HTC's instructions for [R jobs](http://chtc.cs.wisc.edu/MATLABandR.shtml){:target="_blank"} 
+ * HTC's instructions for [Python jobs](http://chtc.cs.wisc.edu/python-jobs.shtml){:target="_blank"} 
 5. Give this implementation a description and add any tags you'd like
 6. Submit Implementation 
 
@@ -63,7 +65,7 @@ Data sets are pre-processed patient data to be analyzed. <br />
 
 1. Give the Data Set a unique name and select the associated data collection
 2. Provide URL(s) to data files on the SQUID proxy 
- * See HTC's instructions for putting files on [SQUID](http://chtc.cs.wisc.edu/file-avail-squid.shtml) 
+ * See HTC's instructions for putting files on [SQUID](http://chtc.cs.wisc.edu/file-avail-squid.shtml){:target="_blank"}  
  * URL(s) to data sets must be to the data file, **not** a tar, zip, or directory (i.e. one URL per data set)
 3. Add a description for the data set, and any associated tags you'd like
 4. Submit data set
@@ -86,9 +88,9 @@ A batch is an experiment with a list of parameters which are to be used with eac
 3. Submit a parameter file
  * The parameters specified here are used on the implementation of an algorithm
  * Must be .yaml or .yml
- * See example of .yaml file [here](https://github.com/crcox/condortools)
+ * See example of .yaml file [here](https://github.com/crcox/condortools){:target="_blank"} 
 4. Specify the minimum memory per job and the minimum disk space per job
- * If you are unsure on these numbers run a sample job and check the disk usage [(insructions here)](http://chtc.cs.wisc.edu/check-quota.shtml) to refine your estimate 
+ * If you are unsure on these numbers run a sample job and check the disk usage [(insructions here)](http://chtc.cs.wisc.edu/check-quota.shtml){:target="_blank"}  to refine your estimate 
 5. Check Flock to expand pool to entire UW instead of just HTCondor
 6. Check Glide to expand pool to search the whole Open Science Grid
 7. Add description and tags
@@ -99,7 +101,7 @@ Use Squall to generate the Condor launch files, with the specified batch informa
 1. Select the batch whose launch files you want 
  * Make sure you are logged in as the user you plan on actually launching the batch on HTCondor as, this is because the files generated will use the HTCondor directory associated with the logged in user
 2. Log in to HTCondor, unpack the files, and launch the jobs
- * See HTC's instructions for submitting jobs via a [DAG](http://research.cs.wisc.edu/htcondor/manual/current/2_10DAGMan_Applications.html#SECTION003104000000000000000) 
+ * See HTC's instructions for submitting jobs via a [DAG](http://research.cs.wisc.edu/htcondor/manual/current/2_10DAGMan_Applications.html#SECTION003104000000000000000){:target="_blank"}  
  * Squall will provide the DAG in the top level of the files
 
 ## Tags
