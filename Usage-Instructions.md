@@ -95,6 +95,7 @@ A batch is an experiment with a list of parameters which are to be used with eac
 
 ### Download Launch Files 
 Use Squall to generate the Condor launch files, with the specified batch information. 
+
 1. Select the batch whose launch files you want 
  * Make sure you are logged in as the user you plan on actually launching the batch on HTCondor as, this is because the files generated will use the HTCondor directory associated with the logged in user
 2. Log in to HTCondor, unpack the files, and launch the jobs
@@ -103,10 +104,12 @@ Use Squall to generate the Condor launch files, with the specified batch informa
 
 ## Tags
 Tags are used to add meta-data to other objects. 
+
 1. Provide the name of the tag
 2. Submit 
 
 # Submitting Results to Squall
+
 1. Return to Squall and navigate to the Batch page
 2. Under 'Upload Results' select the batch which these results correspond to
 3. Upload the associated **JSON** results returned from HTCondor
