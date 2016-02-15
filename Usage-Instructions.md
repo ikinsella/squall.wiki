@@ -49,7 +49,7 @@ An implementation is the code necessary to run the specified algorithm.
 1. Give the implementation a name and associated algorithm
 2. Provide a link to the code on the SQUID proxy 
  * See HTC's instructions for putting files on [SQUID](http://chtc.cs.wisc.edu/file-avail-squid.shtml)
- * This URL should be to a tar.gz file, which will be untarred later by Squall
+ * This URL should be to a [tar.gz](http://www.simplehelp.net/2008/12/15/how-to-create-and-extract-zip-tar-targz-and-tarbz2-files-in-linux/) file, which will be untarred later by Squall
 3. Include a setup shell script, which will be run before the executable and used to setup the runtime environment
  * Can be used to move files around from the untarred source 
  * Can be used to setup environment variables
