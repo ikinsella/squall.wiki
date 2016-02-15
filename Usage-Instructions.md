@@ -39,7 +39,7 @@ All names given to objects using Squall must be unique.
 ### Algorithm
 An algorithm is the analysis you want to run, similar to an equation. The solution should always be the same, but it can be implemented multiple ways. This could be difference in the code used to run the algorithm or different optimizations. An example of an algorithm is LASSO, there are multiple ways to implement this algorithm (optimization routine written in different languages, same routine modified slightly, etc.) but they should all yield relatively the same optimization.
 
-1. Give the algorithm a name, description, and tags (optional)
+1. Give the algorithm a name, description (optional), and tags (optional)
  * This is for your own organization
 2. Submit algorithm
 
@@ -66,7 +66,7 @@ An implementation is the code necessary to run the specified algorithm.
 ### Data Collection
 A data collection contains multiple data sets. 
 
-1. Give the data collection a name, description, and tags (optional)
+1. Give the data collection a name, description (optional), and tags (optional)
  * This is for your own organization
 2. Submit data collection 
 
