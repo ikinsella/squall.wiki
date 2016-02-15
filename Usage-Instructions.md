@@ -3,12 +3,12 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 * [Running Squall Locally](#running-squall-locally)
 * [Logging in and Creating a User](#logging-in-and-creating-a-user)
 * [Using Squall to Create Condor Submission Files](using-squall-to-create-condor-submission-files)
- * [Algorithm](#algorithm)
- * [Data](#data)
- * [Experiment](#experiment)
- * [Batch](#batch)
- * [Tags](#tags)
-*[Submitting Results to Squall](submitting-results-to-squall)
+ * [Algorithm](#algorithm-)
+ * [Data](#data-)
+ * [Experiment](#experiment-)
+ * [Batch](#batch-)
+ * [Tags](#tags-)
+* [Submitting Results to Squall](submitting-results-to-squall)
 
 # Running Squall Locally*
 1. From the command line clone the repository 
