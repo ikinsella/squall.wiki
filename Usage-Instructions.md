@@ -6,9 +6,9 @@ This page provides instructions on how to use Squall to create HTCondor batches,
  * [Algorithm](#algorithm-)
  * [Data](#data-)
  * [Experiment](#experiment-)
- * [Batch](#batch-)
- * [Tags](#tags-)
-* [Submitting Results to Squall](submitting-results-to-squall)
+ * [Batch](#batch)
+ * [Tags](#tags)
+* [Submitting Results to Squall](#submitting-results-to-squall)
 
 # Running Squall Locally*
 1. From the command line clone the repository 
