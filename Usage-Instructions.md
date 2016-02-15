@@ -46,10 +46,19 @@ An implementation is the code necessary to run the specified algorithm.
 5. Give this implementation a description and add any tags you'd like
 
 ## Creating a Data Collection and Data Set <br />
-1. 
-2.
-3.
+### Data Collection
+A data collection contains multiple data sets. 
+1. Give the data collection a name, description, and tags (optional)
+ * This is for your own organization
+2. Submit data collection 
 
+### Data Sets
+Data sets are pre-processed patient data to be analyzed. 
+1. Give the Data Set a unique name and select the associated data collection
+2. Provide URL(s) to data files on the SQUID proxy 
+ * See HTC's instructions for putting files on [SQUID](http://chtc.cs.wisc.edu/file-avail-squid.shtml) 
+ * URL(s) to data sets must be to the data file, **not** a tar, zip, or directory (i.e. one URL per data set)
+3.
 ## Creating an Experiment <br />
 ## Creating a Batch<br />
 ## Creating Tags
