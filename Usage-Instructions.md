@@ -22,6 +22,9 @@
 
 # Using Squall to Create Condor Submission Files<br />
 ## Creating an Algorithm and Implementation<br />
+An algorithm is the analysis you want to run, similar to an equation. The solution should always be the same, but it can be implemented multiple ways. This could be difference in the code used to run the algorithm or different optimizations.
+
+An implementation is the code necessary to run the specified algorithm
 ## Creating a Data Collection and Data Set <br />
 ## Creating an Experiment <br />
 ## Creating a Batch<br />
