@@ -23,7 +23,7 @@
 # Using Squall to Create Condor Submission Files<br />
 All names given to objects using Squall must be unique. 
 
-## Creating an Algorithm and Implementation<br />
+## Algorithm <br />
 ### Algorithm
 An algorithm is the analysis you want to run, similar to an equation. The solution should always be the same, but it can be implemented multiple ways. This could be difference in the code used to run the algorithm or different optimizations. An example of an algorithm is LASSO, there are multiple ways to implement this algorithm (optimization routine written in different languages, same routine modified slightly, etc.) but they should all yield relatively the same optimization.
 
@@ -46,7 +46,7 @@ An implementation is the code necessary to run the specified algorithm.
 5. Give this implementation a description and add any tags you'd like
 6. Submit Implementation 
 
-## Creating a Data Collection and Data Set <br />
+## Data <br />
 ### Data Collection
 A data collection contains multiple data sets. 
 1. Give the data collection a name, description, and tags (optional)
@@ -62,7 +62,7 @@ Data sets are pre-processed patient data to be analyzed.
 3. Add a description for the data set, and any associated tags you'd like
 4. Submit data set
 
-## Creating an Experiment <br />
+## Experiment <br />
 An experiment is a group of data collections which can have multiple algorithms operating on them.
 
 1. Give the Experiment a name
@@ -71,6 +71,13 @@ An experiment is a group of data collections which can have multiple algorithms 
 4. Submit 
 
 ## Creating a Batch<br />
+A batch is an experiment with a list of parameters which are to be used with each algorithm for each data set.  
+
+### Create a Batch
+
+### Download Launch Files 
+
+### Upload Results 
 
 ## Creating Tags
 
