@@ -12,4 +12,19 @@
 <br />`python manage.py server`
 6. Open Chrome and navigate to localhost (http://127.0.0.1:5000/)
 <br /><br />* You must use a Unix based OS
-# Setting Up a Batch in Squall
+
+# Logging in and Creating a User
+1. Log in with the username 'admin' and the password 'password'
+2. Create a new user by navigating to the Create User tab<br />
+ * For HTCondor Submit directory choose the directory on the HTCondor submit node that you intend to submit these jobs from
+ * This must be the **full** path<br />
+3. Logout of admin, and log in as the newly created user
+
+# Using Squall to Create Condor Submission Files<br />
+## Creating an Algorithm and Implementation<br />
+## Creating a Data Collection and Data Set <br />
+## Creating an Experiment <br />
+## Creating a Batch<br />
+## Creating Tags
+
+# Submitting Results to Squall 
