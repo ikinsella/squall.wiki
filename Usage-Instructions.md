@@ -42,6 +42,7 @@ An implementation is the code necessary to run the specified algorithm.
  * Can be used to move files around from the untarred source 
  * Can be used to setup environment variables
 4. Add a path to the executable file that will be used 
+ * If you are using MATLAB code, an example of the executable would be the compiled MATLAB code. Which must be compiled before submitting it to Squall. In this scenario, one of your URLs would be to runtime environment for this code. 
  * This should be the path the executable in the code structure you submitted
  * HTC's instructions for [MATLAB jobs](http://chtc.cs.wisc.edu/matlab-jobs.shtml)
  * HTC's instructions for [R jobs](http://chtc.cs.wisc.edu/MATLABandR.shtml)
@@ -85,11 +86,27 @@ A batch is an experiment with a list of parameters which are to be used with eac
  * Must be .yaml or .yml
  * See example of .yaml file [here](https://github.com/crcox/condortools)
 4. Specify the minimum memory per job and the minimum disk space per job
- *
+ * If you are unsure on these numbers run a sample job and check the disk usage [(insructions here)](http://chtc.cs.wisc.edu/check-quota.shtml) to refine your estimate 
+5. Check Flock to expand pool to entire UW instead of just HTCondor
+6. Check Glide to expand pool to search the whole Open Science Grid
+7. Add description and tags
+
 ### Download Launch Files 
+Use Squall to generate the Condor launch files, with the specified batch information. 
+1. Select the batch whose launch files you want 
+ * Make sure you are logged in as the user you plan on actually launching the batch on HTCondor as, this is because the files generated will use the HTCondor directory associated with the logged in user
+2. Log in to HTCondor, unpack the files, and launch the jobs
+ * See HTC's instructions for submitting jobs via a [DAG](http://research.cs.wisc.edu/htcondor/manual/current/2_10DAGMan_Applications.html#SECTION003104000000000000000) 
+ * Squall will provide the DAG in the top level of the files
 
-### Upload Results 
+## Tags
+Tags are used to add meta-data to other objects. 
+1. Provide the name of the tag
+2. Submit 
 
-## Creating Tags
-
-# Submitting Results to Squall 
+# Submitting Results to Squall
+1. Return to Squall and navigate to the Batch page
+2. Under 'Upload Results' select the batch which these results correspond to
+3. Upload the associated **JSON** results returned from HTCondor
+4. Submit
+ * These results are now in the database and can be queried
