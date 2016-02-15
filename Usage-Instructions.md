@@ -1,5 +1,15 @@
 This page provides instructions on how to use Squall to create HTCondor batches, and how to setup Squall on your machine. 
 
+* [Running Squall Locally](#running-squall-locally)
+* [Logging in and Creating a User](#logging-in-and-creating-a-user)
+* [Using Squall to Create Condor Submission Files](using-squall-to-create-condor-submission-files)
+ * [Algorithm](#algorithm)
+ * [Data](#data)
+ * [Experiment](#experiment)
+ * [Batch](#batch)
+ * [Tags](#tags)
+*[Submitting Results to Squall](submitting-results-to-squall)
+
 # Running Squall Locally*
 1. From the command line clone the repository 
 <br />`git clone https://github.com/ikinsella/squall.git`
@@ -78,7 +88,7 @@ An experiment is a group of data collections which can have multiple algorithms 
 3. Add a description for the experiment and added any tags you'd like
 4. Submit 
 
-## Creating a Batch<br />
+## Batch<br />
 A batch is an experiment with a list of parameters which are to be used with each algorithm for each data set.  
 
 ### Create a Batch
