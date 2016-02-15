@@ -58,7 +58,7 @@ A data collection contains multiple data sets.
 2. Submit data collection 
 
 ### Data Sets
-Data sets are pre-processed patient data to be analyzed. 
+Data sets are pre-processed patient data to be analyzed. <br />
 1. Give the Data Set a unique name and select the associated data collection
 2. Provide URL(s) to data files on the SQUID proxy 
  * See HTC's instructions for putting files on [SQUID](http://chtc.cs.wisc.edu/file-avail-squid.shtml) 
