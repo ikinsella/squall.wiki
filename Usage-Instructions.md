@@ -21,10 +21,19 @@
 3. Logout of admin, and log in as the newly created user
 
 # Using Squall to Create Condor Submission Files<br />
-## Creating an Algorithm and Implementation<br />
-An algorithm is the analysis you want to run, similar to an equation. The solution should always be the same, but it can be implemented multiple ways. This could be difference in the code used to run the algorithm or different optimizations. An example of an algorithm is LASSO, there are multiple ways to solve this algorithm but they should all yield relatively the same optimization. ame optimization routine written in different languages, same routine modified slightly, etc.)
+All names given to objects using Squall must be unique. 
 
-An implementation is the code necessary to run the specified algorithm
+## Creating an Algorithm and Implementation<br />
+An algorithm is the analysis you want to run, similar to an equation. The solution should always be the same, but it can be implemented multiple ways. This could be difference in the code used to run the algorithm or different optimizations. An example of an algorithm is LASSO, there are multiple ways to implement this algorithm (optimization routine written in different languages, same routine modified slightly, etc.) but they should all yield relatively the same optimization.
+
+1. Give the algorithm a name, description, and tags (optional)
+ * This is for your own organization
+
+An implementation is the code necessary to run the specified algorithm.
+
+1. Give the implementation a name, description, and tags (optional)
+2. Include a setup script 
+
 ## Creating a Data Collection and Data Set <br />
 ## Creating an Experiment <br />
 ## Creating a Batch<br />
