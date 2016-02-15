@@ -43,6 +43,9 @@ An implementation is the code necessary to run the specified algorithm.
  * Can be used to setup environment variables
 4. Add a path to the executable file that will be used 
  * This should be the path the executable in the code structure you submitted
+ * HTC's instructions for [MATLAB jobs](http://chtc.cs.wisc.edu/matlab-jobs.shtml)
+ * HTC's instructions for [R jobs](http://chtc.cs.wisc.edu/MATLABandR.shtml)
+ * HTC's instructions for [Python jobs](http://chtc.cs.wisc.edu/python-jobs.shtml)
 5. Give this implementation a description and add any tags you'd like
 6. Submit Implementation 
 
@@ -74,7 +77,15 @@ An experiment is a group of data collections which can have multiple algorithms 
 A batch is an experiment with a list of parameters which are to be used with each algorithm for each data set.  
 
 ### Create a Batch
-
+1. Name the batch
+2. Provide associated Experiment, Implementation, and Data Set
+ * If you want to run multiple data sets or implementations, then additional batches will have to be created
+3. Submit a parameter file
+ * The parameters specified here are used on the implementation of an algorithm
+ * Must be .yaml or .yml
+ * See example of .yaml file [here](https://github.com/crcox/condortools)
+4. Specify the minimum memory per job and the minimum disk space per job
+ *
 ### Download Launch Files 
 
 ### Upload Results 
