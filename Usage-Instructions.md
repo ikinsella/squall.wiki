@@ -32,7 +32,11 @@ An algorithm is the analysis you want to run, similar to an equation. The soluti
 An implementation is the code necessary to run the specified algorithm.
 
 1. Give the implementation a name, description, and tags (optional)
-2. Include a setup script 
+2. Include a setup shell script, which will be run before the executable and used to setup the runtime environment
+ * Can be used to move files around from the untarred source 
+ * Can be used to setup environment variables
+3. Add a path to the executable file that will be used 
+ * This should be the path the executable in the code structure you submitted
 
 ## Creating a Data Collection and Data Set <br />
 ## Creating an Experiment <br />
