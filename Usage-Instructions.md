@@ -1,4 +1,4 @@
-# Running the Squall Locally*
+# Running Squall Locally*
 1. From the command line clone the repository 
 <br />`git clone https://github.com/ikinsella/squall.git`
 2. Change directory to flaskapp
@@ -53,12 +53,14 @@ An implementation is the code necessary to run the specified algorithm.
 ## Data <br />
 ### Data Collection
 A data collection contains multiple data sets. 
+
 1. Give the data collection a name, description, and tags (optional)
  * This is for your own organization
 2. Submit data collection 
 
 ### Data Sets
 Data sets are pre-processed patient data to be analyzed. <br />
+
 1. Give the Data Set a unique name and select the associated data collection
 2. Provide URL(s) to data files on the SQUID proxy 
  * See HTC's instructions for putting files on [SQUID](http://chtc.cs.wisc.edu/file-avail-squid.shtml) 
