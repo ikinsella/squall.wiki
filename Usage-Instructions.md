@@ -44,6 +44,7 @@ An implementation is the code necessary to run the specified algorithm.
 4. Add a path to the executable file that will be used 
  * This should be the path the executable in the code structure you submitted
 5. Give this implementation a description and add any tags you'd like
+6. Submit Implementation 
 
 ## Creating a Data Collection and Data Set <br />
 ### Data Collection
@@ -58,9 +59,19 @@ Data sets are pre-processed patient data to be analyzed.
 2. Provide URL(s) to data files on the SQUID proxy 
  * See HTC's instructions for putting files on [SQUID](http://chtc.cs.wisc.edu/file-avail-squid.shtml) 
  * URL(s) to data sets must be to the data file, **not** a tar, zip, or directory (i.e. one URL per data set)
-3.
+3. Add a description for the data set, and any associated tags you'd like
+4. Submit data set
+
 ## Creating an Experiment <br />
+An experiment is a group of data collections which can have multiple algorithms operating on them.
+
+1. Give the Experiment a name
+2. Add associated Data Collections and Algorithms to the Experiment
+3. Add a description for the experiment and added any tags you'd like
+4. Submit 
+
 ## Creating a Batch<br />
+
 ## Creating Tags
 
 # Submitting Results to Squall 
