@@ -4,4 +4,4 @@
 [Development Documentation](https://github.com/ikinsella/squall/wiki/Development-Documentation)<br />
 [Future Development](https://github.com/ikinsella/squall/wiki/Future-Development)<br />
 [Glossary](https://github.com/ikinsella/squall/wiki/Glossary)<br />
-
+[FAQ](https://github.com/ikinsella/squall/wiki/FAQ)<br />
