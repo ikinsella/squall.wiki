@@ -38,7 +38,7 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 Note: All names given to objects using Squall must be unique otherwise they will not be accepted
 
 ## Code (Pre-Processing, Analysis, ect.) <br />
-### Algorithm - Description Inadequate The Output can vary
+### Algorithm
 An Algorithm is an entity describing the computation you intend to be run within a single job. This could be a simulation, pre-processing procedure, or analysis. While an algorithm may be implemented in many ways (differences in programming language, different optimization routines for a common cost function, ect.), these implementation-level differences do not entail different algorithms for sake of organizing ones research using squall. An example of an algorithm could be the LASSO, there are multiple ways to implement this algorithm, each implementation is solving the same problem (down to differences in tuning parameters).
 
 1. Give the Algorithm a name, description (optional), and tags (optional)
@@ -61,10 +61,7 @@ be run before the executable and used to setup the runtime environment
  * i.e. a setup script may be used to setup the environment variables needed to run compiled matlab code with the runtime environment
 4. Add a path to the executable file that will be used 
  * If you are using MATLAB, an example of the executable would be the compiled MATLAB code. Note that code must be compiled before submitting it to Squall.
- * This should be the path to the executable within the source code directory (see setup.sh example)
- * HTC's instructions for [MATLAB jobs](http://chtc.cs.wisc.edu/matlab-jobs.shtml)
- * HTC's instructions for [R jobs](http://chtc.cs.wisc.edu/MATLABandR.shtml) 
- * HTC's instructions for [Python jobs](http://chtc.cs.wisc.edu/python-jobs.shtml) 
+ * This should be the path to the executable relative to the level above the source code directory (see setup.sh example)
 5. Provide a name and description (optional) along with any tags (optional) you'd like
 6. Submit Implementation 
 
@@ -133,3 +130,9 @@ Tags are used to add meta-data to other objects.
 3. Upload the associated **JSON** results returned from HTCondor
 4. Submit
  * These results are now in the database and can be queried
+
+
+In this scenario, one of your URLs would be to runtime environment for this code. 
+ * HTC's instructions for [MATLAB jobs](http://chtc.cs.wisc.edu/matlab-jobs.shtml)
+ * HTC's instructions for [R jobs](http://chtc.cs.wisc.edu/MATLABandR.shtml) 
+ * HTC's instructions for [Python jobs](http://chtc.cs.wisc.edu/python-jobs.shtml) 
