@@ -8,7 +8,7 @@ See [here](https://github.com/ikinsella/squall/wiki/Development-Documentation#ho
 You can ask your questions here on the Github repository and one of us, or maybe even someone else using the web application, will try to respond.
 
 ### What do I do if I forget my password?
-We currently do not have a solution to forgotten passwords.
+We currently do not have a method to recover or change forgotten passwords.
 
 ### How do I learn more about HTCondor?
 The Center of High Throughput Computing (CHTC) has extensive information on HTCondor that you can take a look at [here](https://research.cs.wisc.edu/htcondor/). 
