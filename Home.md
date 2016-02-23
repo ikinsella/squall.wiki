@@ -1,6 +1,6 @@
 Welcome to the squall wiki!
 
-![](http://static1.squarespace.com/static/54cfc328e4b0b90ad0da5458/t/56258447e4b043d43a710b88/1445299274386/sooth-crying-baby)
+![](https://www.amrita.edu/sites/default/files/computational_1.jpg)
 
 Proin molestie lacinia lacus, pellentesque tempor lectus. Proin bibendum sodales blandit. Donec eu enim at neque consectetur consequat. Suspendisse eu sollicitudin lorem. Donec imperdiet ullamcorper risus at rhoncus. Nulla placerat at justo ac bibendum. Nullam at cursus magna. Mauris ultricies libero vel mi porta volutpat quis pharetra metus. Nam velit risus, pharetra eu commodo sit amet, tempor id eros. Nunc laoreet libero ex, nec vehicula nisl interdum eget. Aliquam mollis, magna ut imperdiet imperdiet, massa massa consectetur erat, et facilisis nunc libero fringilla dolor. Morbi in nibh euismod, dignissim ipsum eget, aliquam neque. Sed libero turpis, luctus vel convallis accumsan, cursus ac quam. Aliquam posuere, sapien vel rhoncus pulvinar, urna lectus ullamcorper nulla, ac auctor sem tellus quis odio. Cras tincidunt mauris non lorem iaculis, vitae imperdiet nulla imperdiet.
 
