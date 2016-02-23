@@ -5,7 +5,7 @@ MongoDB is a non-relational database which provides superior flexibility for han
 
 In SQLite, searches are either ‘all or nothing’, meaning that they either completely execute or do not execute at all. However, in MongoDB the idea of ‘all or nothing’ only exists for a [single document](https://www.thoughtworks.com/insights/blog/nosql-databases-overview). This can be a problem if an operation is supposed to change multiple documents and gets interrupted unexpectedly. This would lead to inaccurate data. As a result, extra care needs to be taken to maintain data integrity.  SQLite databases are also generally easier to implement, but at the cost of having a more rigid structure.
 
-###Current solution (better title?)
+###Current Configuration
 SQLite was used for initial development. SQLite was much simpler to implement in the short term and since only a small amount of data is being stored initially this solution better meets our immediate needs. By choosing SQLite the database was able to get built faster, while still allowing for all the user submitted data to get stored correctly.  A noSQL database, MongoDB, will still be used in the future since it is much more flexible and can better store the results obtained from HTCondor.
 
 #Web App
