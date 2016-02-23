@@ -8,6 +8,6 @@ Our code follows the [model-view-controller (MVC) architectural pattern](https:/
 ##How to Contribute
 If you found an issue with the project, please submit a new issue to the GitHub issues page.
 
-To develop for this project, first clone the repository. To clone the repository click on the copy to clipboard button on the https://github.com/ikinsella/squall homepage ![](https://github.com/ikinsella/squall/blob/master/images/CopyToClipboard.png).  Then, in your desired folder, type ‘git clone’ followed by the address of the repo you cloned.  After that make a branch and do your development.  When you are finished with your development submit a pull request ![](https://github.com/ikinsella/squall/blob/master/images/PullRequest.png) so your code can be reviewed. 
+To develop for this project, first clone the repository. To clone the repository click on the copy to clipboard button on the https://github.com/ikinsella/squall homepage ![](https://github.com/ikinsella/squall/blob/master/images/CopyToClipboard.png)<br />.  Then, in your desired folder, type ‘git clone’ followed by the address of the repo you cloned.  After that make a branch and do your development.  When you are finished with your development submit a pull request ![](https://github.com/ikinsella/squall/blob/master/images/PullRequest.png)<br /> so your code can be reviewed. 
 
 ##Our Philosophy (maybe)
