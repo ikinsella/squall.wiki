@@ -2,9 +2,11 @@
 **Algorithm** <br />
 **Dataset** <br />
 **Data Collections** <br />
-**Batch** <br />
-**Job** - a single operation on HTCondor <br />
+**Batch** - a group of jobs <br />
+**Job** - a single independent operation on HTCondor <br />
 **Flask** <br />
-**HTCondor** <br />
+[**HTCondor**](http://research.cs.wisc.edu/htcondor/) <br />
+**HTCondor Submit File** - describes the jobs to run, input files, output files and specific requirements (like memory) for jobs <br />
+For more information see [here](http://chtc.cs.wisc.edu/approach.shtml)
 **MongoDB** <br />
 **Sqlite** <br />
