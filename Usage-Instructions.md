@@ -37,7 +37,7 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 # Using Squall to Create Condor Submission Files<br />
 Note: All names given to objects using Squall must be unique otherwise they will not be accepted
 
-## Algorithm <br />
+## Code (Pre-Processing, Analysis, ect.) <br />
 ### Algorithm
 An algorithm is the analysis you want to run, similar to an equation. The solution should always be the same, but it can be implemented multiple ways. This could be difference in the code used to run the algorithm or different optimizations. An example of an algorithm is LASSO, there are multiple ways to implement this algorithm (optimization routine written in different languages, same routine modified slightly, etc.) but they should all yield relatively the same optimization.
 
