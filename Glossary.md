@@ -1,10 +1,10 @@
-**Implementation**
-**Algorithm**
-**Dataset**
-**Data Collections**
-**Batch**
-**Job** - a single operation on HTCondor
-**Flask**
-**HTCondor**
-**MongoDB**
-**Sqlite**
+**Implementation** <br />
+**Algorithm** <br />
+**Dataset** <br />
+**Data Collections** <br />
+**Batch** <br />
+**Job** - a single operation on HTCondor <br />
+**Flask** <br />
+**HTCondor** <br />
+**MongoDB** <br />
+**Sqlite** <br />
