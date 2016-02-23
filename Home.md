@@ -1,14 +1,23 @@
-Welcome to the squall wiki!
-
 ![](https://www.amrita.edu/sites/default/files/computational_1.jpg)
 
-Proin molestie lacinia lacus, pellentesque tempor lectus. Proin bibendum sodales blandit. Donec eu enim at neque consectetur consequat. Suspendisse eu sollicitudin lorem. Donec imperdiet ullamcorper risus at rhoncus. Nulla placerat at justo ac bibendum. Nullam at cursus magna. Mauris ultricies libero vel mi porta volutpat quis pharetra metus. Nam velit risus, pharetra eu commodo sit amet, tempor id eros. Nunc laoreet libero ex, nec vehicula nisl interdum eget. Aliquam mollis, magna ut imperdiet imperdiet, massa massa consectetur erat, et facilisis nunc libero fringilla dolor. Morbi in nibh euismod, dignissim ipsum eget, aliquam neque. Sed libero turpis, luctus vel convallis accumsan, cursus ac quam. Aliquam posuere, sapien vel rhoncus pulvinar, urna lectus ullamcorper nulla, ac auctor sem tellus quis odio. Cras tincidunt mauris non lorem iaculis, vitae imperdiet nulla imperdiet.
+Welcome to the Squall wiki! 
 
-# Motivation 
-![](http://catgalaxy.net/wp-content/uploads/2015/06/2031_british_shorthair_cat.jpg)
+This wiki includes information on the following areas:
+* What is Squall?
+* Motivation
+* Features of Squall
+* Usage Instructions and User Contract
+* Developer Documentation
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer ac vehicula nisl, vel mollis velit. Donec a purus nec tortor tempor fringilla sed vitae turpis. Nulla fringilla at tortor ut suscipit. Curabitur arcu urna, ullamcorper vel ex et, lacinia dictum turpis. Sed auctor metus nec leo finibus eleifend. Quisque at diam maximus, pulvinar sapien vel, euismod augue. Suspendisse eros nulla, convallis non blandit eget, efficitur at sapien. Nulla rutrum vehicula dui, non scelerisque nunc suscipit vitae. Nullam id enim blandit, bibendum orci sit amet, efficitur nisi.
+# What is Squall? 
+_noun_
 
-Aliquam erat volutpat. Pellentesque condimentum nisl vitae odio scelerisque, sit amet rutrum leo imperdiet. Integer at malesuada elit. Pellentesque dictum pretium orci in dignissim. Vivamus semper ex quis ipsum interdum accumsan. Maecenas pharetra odio sit amet lacus cursus, interdum finibus libero suscipit. Ut ac odio lectus. Praesent pellentesque massa vitae mattis mollis.
+1. a sudden violent gust of wind or a localized storm, especially one bringing rain, snow, or sleet.
 
-Donec ut iaculis augue. Quisque lacinia scelerisque vehicula. Sed efficitur ornare mauris vitae viverra. Fusce vehicula consequat maximus. Vestibulum ligula felis, imperdiet sit amet velit sed, porta mattis nunc. In pretium vel nisl vitae pellentesque. Nam molestie pharetra vestibulum. Nullam eu urna ex. Morbi non felis nec nulla pretium blandit tristique in ante. Etiam ut purus vitae ligula pulvinar pharetra vitae ut turpis. In tincidunt nibh at erat tincidunt venenatis. Proin lacinia ex vel justo tristique, ac consectetur enim venenatis. Suspendisse rutrum ante id finibus consequat.
+_verb_
+
+1. (of a baby or small child) cry noisily and continuously.
+
+_Web Application_
+
+Squall is a web application for performing multi-voxel pattern analysis with [HTCondor](http://chtc.cs.wisc.edu/).
