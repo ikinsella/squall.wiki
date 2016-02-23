@@ -14,7 +14,7 @@ We currently do not have a solution to forgotten passwords.
 The Center of High Throughput Computing (CHTC) has extensive information on HTCondor that you can take a look at [here](https://research.cs.wisc.edu/htcondor/). 
 
 ### How do I gain access to computing resources managed by HTCondor?
-If you are a UW-Madison affiliated researcher or an external collaborator with an on-campus sponsor, the CHTC serves as the campus' research computing facilitators. This means that they can provide you with access to distributed and high throughput computing resources as well as orientation sessions and personal assistance using these resources all free of charge. More information about the CHTC and the services they offer can be found [here](http://chtc.cs.wisc.edu/). HTCondor is a part of the Open Science Grid (OSG). You can read more about the OSG [http://www.opensciencegrid.org/](here).
+If you are a UW-Madison affiliated researcher or an external collaborator with an on-campus sponsor, the CHTC serves as the campus' research computing facilitators. This means that they can provide you with access to distributed and high throughput computing resources as well as orientation sessions and personal assistance using these resources all free of charge. More information about the CHTC and the services they offer can be found [here](http://chtc.cs.wisc.edu/). HTCondor is a part of the Open Science Grid (OSG). You can read more about the OSG [here](http://www.opensciencegrid.org/).
 
 ### What is a batch?
 A batch is a a group of jobs in an experiment. These jobs utilize an algorithm, with variations in the jobs coming from varying algorithm parameter values.
