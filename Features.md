@@ -13,4 +13,4 @@ SQLite was used for initial development. SQLite was much simpler to implement in
 Flask is the framework used to construct the web application. Primarily used in smaller web applications, Flask provides standard and extensible templates for development and requires relatively minimal set up. You can read more about Flask [here](http://flask.pocoo.org/).
 
 ###API
-The web application also utilizes an application programming interface (API). Through integration with a web application, the API facilitates cross talk and data sharing between systems. 
+The web application also utilizes an application programming interface (API). Through integration with a web application, the API facilitates cross talk and data sharing between systems. Further information can be found [here](https://en.wikipedia.org/wiki/Application_programming_interface).
