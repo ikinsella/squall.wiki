@@ -24,4 +24,4 @@ A batch is a a group of jobs in an experiment. These jobs utilize an algorithm, 
 ### What are jobs?
 From the HTCondor [site](https://research.cs.wisc.edu/htcondor/quick-start.html): "Each job has an associated submit description file. This plain text file contains a set of line-oriented commands that describe the environment of the job as it runs."
 
-You can view other terminology [here].
+You can view other terminology in our [glossary](https://github.com/ikinsella/squall/wiki/Glossary).
