@@ -10,14 +10,7 @@ This wiki includes information on the following areas:
 * Developer Documentation
 
 # What is Squall? 
-_noun_
 
-1. a sudden violent gust of wind or a localized storm, especially one bringing rain, snow, or sleet.
+Squall is a web application for performing multi-voxel pattern analysis with [HTCondor](http://chtc.cs.wisc.edu/). The web application contains numerous forms to submit the necessary components for your jobs, as well as additional meta-data. This additional meta-data is stored in a database, that can be searched should you wish to re-run analyses. Once all the necessary information is in the database, you can use Squall to generate the HTCondor submission files. 
 
-_verb_
-
-1. (of a baby or small child) cry noisily and continuously.
-
-_web application_
-
-1. Squall is a web application for performing multi-voxel pattern analysis with [HTCondor](http://chtc.cs.wisc.edu/). Squall can be used to store information on previous jobs run (both meta-data and results). It also simplifies runnings jobs on HTCondor by auto-generating the necessary submission files. 
+Once your jobs on HTCondor are completed and your results are in a JSON format, those can be submitted to the database. After your results JSON is in the database, you will be able to query it for future analysis. 
