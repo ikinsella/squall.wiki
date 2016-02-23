@@ -9,4 +9,8 @@ In SQLite, searches are either ‘all or nothing’, meaning that they either co
 SQLite was used for initial development. SQLite was much simpler to implement in the short term and since only a small amount of data is being stored initially this solution better meets our immediate needs. By choosing SQLite the database was able to get built faster, while still allowing for all the user submitted data to get stored correctly.  A noSQL database, MongoDB, will still be used in the future since it is much more flexible and can better store the results obtained from HTCondor.
 
 #Web App
-The function of the web application is to user interface with the database. Flask is the framework used to construct the web application. Primarily used in smaller web applications, Flask provides standard and extensible templates for development and requires relatively minimal set up. The web application also utilizes an application programming interface (API). Through integration with a web application, the API facilitates cross talk and data sharing between systems. 
+###Flask
+Flask is the framework used to construct the web application. Primarily used in smaller web applications, Flask provides standard and extensible templates for development and requires relatively minimal set up. 
+
+###API
+The web application also utilizes an application programming interface (API). Through integration with a web application, the API facilitates cross talk and data sharing between systems. 
