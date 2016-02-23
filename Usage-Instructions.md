@@ -35,7 +35,7 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 3. Logout of admin, and log in as the newly created user
 
 # Using Squall to Create Condor Submission Files<br />
-All names given to objects using Squall must be unique. 
+Note: All names given to objects using Squall must be unique otherwise they will not be accepted
 
 ## Algorithm <br />
 ### Algorithm
