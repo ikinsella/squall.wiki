@@ -1,5 +1,3 @@
-[SQUID](http://chtc.cs.wisc.edu/file-avail-squid.shtml)
-
 ##Developer Tools
 In order to contribute towards this project it is critical to be aware and fairly fluent with some useful development tools.  Most important among these is Git which is widely used for version control.  It allows many software developers to work on a project separately at the same time.  Additionally, it provides a backup of the code if you use a hosting service such as GitHub.
 Another important tool for this project is HTCondor.  Although it is not strictly necessary to understand the inner workings of HTCondor, it will be helpful to understand the basic architecture such as how data is submitted and how jobs are [returned](https://research.cs.wisc.edu/htcondor/manual/quickstart.html).
