@@ -20,4 +20,4 @@ If you are a UW-Madison affiliated researcher or an external collaborator with a
 A batch is a a group of jobs in an experiment. These jobs utilize an algorithm, with variations in the jobs coming from varying algorithm parameter values.
 
 ### What are jobs?
-From the HTCondor [https://research.cs.wisc.edu/htcondor/quick-start.html](site): "Each job has an associated submit description file. This plain text file contains a set of line-oriented commands that describe the environment of the job as it runs."
+From the HTCondor [site](https://research.cs.wisc.edu/htcondor/quick-start.html): "Each job has an associated submit description file. This plain text file contains a set of line-oriented commands that describe the environment of the job as it runs."
