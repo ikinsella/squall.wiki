@@ -1,6 +1,13 @@
+[SQUID](http://chtc.cs.wisc.edu/file-avail-squid.shtml)
+
+##Developer Tools
 In order to contribute towards this project it is critical to be aware and fairly fluent with some useful development tools.  Most important among these is Git which is widely used for version control.  It allows many software developers to work on a project separately at the same time.  Additionally, it provides a backup of the code if you use a hosting service such as GitHub.
-	Another important tool for this project is HTCondor.  Although it is not strictly necessary to understand the inner workings of HTCondor, it will be helpful to understand the basic architecture such as how data is submitted and how jobs are returned. (https://research.cs.wisc.edu/htcondor/manual/quickstart.html) 
+Another important tool for this project is HTCondor.  Although it is not strictly necessary to understand the inner workings of HTCondor, it will be helpful to understand the basic architecture such as how data is submitted and how jobs are [returned](https://research.cs.wisc.edu/htcondor/manual/quickstart.html).
 
-	Our code follows the model-view-controller (MVC) architectural pattern (https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller), which is used extensively for user interfaces, and also in web applications (https://www.digitalocean.com/community/tutorials/how-to-structure-large-flask-applications).  The structure allows for clean separation between the user interface, the view, and the data, the model.  The controller is responsible for the interaction between the two.
+##Code Style
+Our code follows the [model-view-controller (MVC) architectural pattern](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller), which is used extensively for user interfaces, and also in [web applications](https://www.digitalocean.com/community/tutorials/how-to-structure-large-flask-applications).  The structure allows for clean separation between the user interface (the view) and the data (the model).  The controller is responsible for the interaction between the two.
 
-	To contribute to the project, first clone the repository. To clone the repository click on the copy to clipboard button on the https://github.com/ikinsella/squall homepage (clipboard button image).  Then, in your desired folder, type ‘git clone XXX’ where XXX is the address of the repo you cloned.  After that make a branch and do your development.  When you are finished with your development submit a pull request (pull request button image) so your code can be reviewed. 
+##How to Contribute
+To contribute to the project, first clone the repository. To clone the repository click on the copy to clipboard button on the https://github.com/ikinsella/squall homepage (clipboard button image).  Then, in your desired folder, type ‘git clone’ followed by the address of the repo you cloned.  After that make a branch and do your development.  When you are finished with your development submit a pull request (pull request button image) so your code can be reviewed. 
+
+##Our Philosophy (maybe)
