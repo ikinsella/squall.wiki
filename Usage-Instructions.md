@@ -58,14 +58,14 @@ As described in the Algorithm section, an Implementation is the entity which emb
 be run before the executable and used to setup the runtime environment
  * Can be used to move files around from the untarred source 
  * Can be used to setup environment variables
- * i.e. a setup script may be used to setup the enviroment variables needed to run matlab code with the runtime environment MCR.
+ * i.e. a setup script may be used to setup the environment variables needed to run compiled matlab code with the runtime environment
 4. Add a path to the executable file that will be used 
- * If you are using MATLAB code, an example of the executable would be the compiled MATLAB code. Which must be compiled before submitting it to Squall. In this scenario, one of your URLs would be to runtime environment for this code. 
- * This should be the path the executable in the code structure you submitted
+ * If you are using MATLAB, an example of the executable would be the compiled MATLAB code. Note that code must be compiled before submitting it to Squall.
+ * This should be the path to the executable within the source code directory (see setup.sh example)
  * HTC's instructions for [MATLAB jobs](http://chtc.cs.wisc.edu/matlab-jobs.shtml)
  * HTC's instructions for [R jobs](http://chtc.cs.wisc.edu/MATLABandR.shtml) 
  * HTC's instructions for [Python jobs](http://chtc.cs.wisc.edu/python-jobs.shtml) 
-5. Give this implementation a description and add any tags you'd like
+5. Provide a name and description (optional) along with any tags (optional) you'd like
 6. Submit Implementation 
 
 ## Data <br />
@@ -107,7 +107,7 @@ A batch is an experiment with a list of parameters which are to be used with eac
  * See example of .yaml file [here](https://github.com/crcox/condortools)
 4. Specify the minimum memory per job and the minimum disk space per job
  * If you are unsure on these numbers run a sample job and check the disk usage ([instructions here](http://chtc.cs.wisc.edu/check-quota.shtml))  to refine your estimate 
-5. Check Flock to expand pool to entire UW instead of just HTCondor
+5. Check Flock if you wish to expand the pool of resources to the entire UW resource pool instead of just the CHTC pool
 6. Check Glide to expand pool to search the whole Open Science Grid
 7. Add description and tags
 
