@@ -31,7 +31,7 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 2. Create a new user by navigating to the Create User tab<br />
  * The HTCondor Submit directory field should contain the absolute path to the HTCondor submit node directory that you will be launching jobs from.
  * This must be the **full** path<br />
- * For example, the path would be '/home/ikinsella' for the submit node username ikinsella.
+ * For example, the path would be '/home/your-username' if the account on the submit node is named you-username and you intend to launch jobs from your home directory
 3. Logout of admin, and log in as the newly created user
 
 # Using Squall to Create Condor Submission Files<br />
