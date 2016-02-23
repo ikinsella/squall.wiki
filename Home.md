@@ -18,6 +18,6 @@ _verb_
 
 1. (of a baby or small child) cry noisily and continuously.
 
-_Web Application_
+_web application_
 
-Squall is a web application for performing multi-voxel pattern analysis with [HTCondor](http://chtc.cs.wisc.edu/).
+1. Squall is a web application for performing multi-voxel pattern analysis with [HTCondor](http://chtc.cs.wisc.edu/). Squall can be used to store information on previous jobs run (both meta-data and results). It also simplifies runnings jobs on HTCondor by auto-generating the necessary submission files. 
