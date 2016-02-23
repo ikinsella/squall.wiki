@@ -6,7 +6,7 @@
 **Job** - a single independent operation on HTCondor <br />
 [**Flask**](http://flask.pocoo.org/) <br />
 [**HTCondor**](http://research.cs.wisc.edu/htcondor/) <br />
-[**HTCondor Submit File**](http://chtc.cs.wisc.edu/approach.shtml) - describes the jobs to run, input files, output files and specific requirements (like memory) for jobs [3] <br />
+**HTCondor Submit File** - describes the jobs to run, input files, output files and specific requirements (like memory) for jobs<sup>3</sup> <br />
 [**MongoDB**](https://www.mongodb.com/) <br />
 [**Sqlite**](https://www.sqlite.org/) <br />
 
