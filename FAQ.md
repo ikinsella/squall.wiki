@@ -2,7 +2,7 @@
 Yes, you can use it for any data computation that utilizes a similar workflow.
 
 ### How can I contribute?
-If you would like to contribute, you can pull from the Github repository and edit the code.
+See [here](https://github.com/ikinsella/squall/wiki/Development-Documentation#how-to-contribute).
 
 ### Where do I go for support?
 You can ask your questions here on the Github repository and one of us, or maybe even someone else using the web application, will try to respond.
