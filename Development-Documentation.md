@@ -6,7 +6,8 @@ Another important tool for this project is HTCondor.  Although it is not strictl
 Our code follows the [model-view-controller (MVC) architectural pattern](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller), which is used extensively for user interfaces, and also in [web applications](https://www.digitalocean.com/community/tutorials/how-to-structure-large-flask-applications).  The structure allows for clean separation between the user interface (the view) and the data (the model).  The controller is responsible for the interaction between the two.
 
 ##How to Contribute
-If you found an issue with the project, please submit a new issue to the GitHub issues page.<br /> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To develop for this project, first clone the repository. To clone the repository click on the copy to clipboard button on the https://github.com/ikinsella/squall homepage (clipboard button image).  Then, in your desired folder, type ‘git clone’ followed by the address of the repo you cloned.  After that make a branch and do your development.  When you are finished with your development submit a pull request (pull request button image) so your code can be reviewed. 
+If you found an issue with the project, please submit a new issue to the GitHub issues page.
+
+To develop for this project, first clone the repository. To clone the repository click on the copy to clipboard button on the https://github.com/ikinsella/squall homepage (clipboard button image).  Then, in your desired folder, type ‘git clone’ followed by the address of the repo you cloned.  After that make a branch and do your development.  When you are finished with your development submit a pull request (pull request button image) so your code can be reviewed. 
 
 ##Our Philosophy (maybe)
