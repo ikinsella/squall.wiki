@@ -29,8 +29,9 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 1. Log in with the username 'admin' and the password 'password'
  * Note: The default admin username and password can be changed by editing line 73 of manage.py
 2. Create a new user by navigating to the Create User tab<br />
- * For HTCondor Submit directory choose the directory on the HTCondor submit node that you intend to submit these jobs from
+ * The HTCondor Submit directory field should contain the absolute path to the HTCondor submit node directory that you will be launching jobs from.
  * This must be the **full** path<br />
+ * For example, the path would be '/home/ikinsella' for the submit node username ikinsella.
 3. Logout of admin, and log in as the newly created user
 
 # Using Squall to Create Condor Submission Files<br />
