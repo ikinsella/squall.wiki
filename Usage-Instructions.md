@@ -38,23 +38,27 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 Note: All names given to objects using Squall must be unique otherwise they will not be accepted
 
 ## Code (Pre-Processing, Analysis, ect.) <br />
-### Algorithm
-An algorithm is the analysis you want to run, similar to an equation. The solution should always be the same, but it can be implemented multiple ways. This could be difference in the code used to run the algorithm or different optimizations. An example of an algorithm is LASSO, there are multiple ways to implement this algorithm (optimization routine written in different languages, same routine modified slightly, etc.) but they should all yield relatively the same optimization.
+### Algorithm - Description Inadequate The Output can vary
+An Algorithm is an entity describing the computation you intend to be run within a single job. This could be a simulation, pre-processing procedure, or analysis. While an algorithm may be implemented in many ways (differences in programming language, different optimization routines for a common cost function, ect.), these implementation-level differences do not entail different algorithms for sake of organizing ones research using squall. An example of an algorithm could be the LASSO, there are multiple ways to implement this algorithm, each implementation is solving the same problem (down to differences in tuning parameters).
 
-1. Give the algorithm a name, description (optional), and tags (optional)
- * This is for your own organization
-2. Submit algorithm
+1. Give the Algorithm a name, description (optional), and tags (optional)
+ * This entity purely organizational and will help keep track of the computations run and results collected
+2. Submit your algorithm
 
 ### Implementation 
-An implementation is the code necessary to run the specified algorithm.
+As described in the Algorithm section, an Implementation is the entity which embodies the code (specific implementation of an algorithm) that will be executed for each job.
 
-1. Give the implementation a name and associated algorithm
-2. Provide a link to the code on the SQUID proxy 
- * See HTC's instructions for putting files on [SQUID](http://chtc.cs.wisc.edu/file-avail-squid.shtml)
- * This URL should be to a [tar.gz](http://www.simplehelp.net/2008/12/15/how-to-create-and-extract-zip-tar-targz-and-tarbz2-files-in-linux/) file, which will be untarred later by Squall
-3. Include a setup shell script, which will be run before the executable and used to setup the runtime environment
+1. Give the Implementation a name and select the parent algorithm to which it will be linked
+2. Provide a URL to downloadable source code tarball
+ * For UW-Madison CHTC users, we recommend hosting your code on the SQUID proxy. Instructions for putting files on SQUID can be found [here](http://chtc.cs.wisc.edu/file-avail-squid.shtml)
+ * This URL must point to a [tar.gz](http://www.simplehelp.net/2008/12/15/how-to-create-and-extract-zip-tar-targz-and-tarbz2-files-in-linux/) file, which will be un-tarred behind the scenes by Squall's wrapper scripts
+3. Provide the path to a setup shell script (optional), which will be sourced to modify the environment prior to execution of the executable
+ * The path provided must point to the location of the setup script within your source code directory
+ * i.e. if your un-tarred source code directory was named MyCode and the setup script contained in the top level was named setup.sh the provided path would be 'MyCode/setup.sh'
+be run before the executable and used to setup the runtime environment
  * Can be used to move files around from the untarred source 
  * Can be used to setup environment variables
+ * i.e. a setup script may be used to setup the enviroment variables needed to run matlab code with the runtime environment MCR.
 4. Add a path to the executable file that will be used 
  * If you are using MATLAB code, an example of the executable would be the compiled MATLAB code. Which must be compiled before submitting it to Squall. In this scenario, one of your URLs would be to runtime environment for this code. 
  * This should be the path the executable in the code structure you submitted
