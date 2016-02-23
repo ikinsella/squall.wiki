@@ -1,4 +1,6 @@
 Please edit.  Still needs work
+
+![](https://github.com/ikinsella/squall/blob/master/images/database.png)
 #Database
 ###SQLite vs. MongoDB
 MongoDB is a non-relational database which provides superior flexibility for handling data. It stores data as documents, which are collections of organized data and the equivalent of a table in SQLite . Data is stored in a hierarchical tree structure, which keeps it organized and makes it easy to interact with. MongoDB allows querying of the database, which is very similar to how data is retrieved in SQLite. Since the way data is interacted with is so similar, MongoDB has become very popular with people transitioning from SQL to [noSQL](http://s3.amazonaws.com/info-mongodb-com/MongoDB_Architecture_Guide.pdf). 
