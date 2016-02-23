@@ -3,11 +3,11 @@
 Welcome to the Squall wiki! 
 
 This wiki includes information on the following areas:
-* What is Squall?
-* Motivation
-* Features of Squall
-* Usage Instructions and User Contract
-* Developer Documentation
+* [What is Squall?](#what-is-squall)
+* [Motivation](https://github.com/ikinsella/squall/wiki/Motivation)
+* [Features of Squall](https://github.com/ikinsella/squall/wiki/Features)
+* [Usage Instructions](https://github.com/ikinsella/squall/wiki/Usage-Instructions)
+* [Developer Documentation](https://github.com/ikinsella/squall/wiki/Development-Documentation)
 
 # What is Squall? 
 
