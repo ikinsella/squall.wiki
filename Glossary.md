@@ -22,7 +22,7 @@ A glossary of terms useful for understanding Squall, its framework, and its depe
 
 **MongoDB** - open-source, noSQL, document database <sup>4</sup><br />
 
-**Sqlite** - self-contained, serverless, zero-configuration, transactional SQL database engine <sup>5</sup> <br />
+**SQLite** - self-contained, serverless, zero-configuration, transactional SQL database engine <sup>5</sup> <br />
 
 
 ### References
