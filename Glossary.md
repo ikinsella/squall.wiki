@@ -10,6 +10,8 @@ A glossary of terms useful for understanding Squall, its framework, and its depe
 
 **Data Set** - pre-processed patient data to be analyzed <br />
 
+**Data Wrangling** - mapping data from raw form into another format <br />
+
 **Flask** - Python web application framework <sup>1</sup> <br />
 
 **HTCondor** - workload management system for computationally intensive jobs, includes job queueing mechanism, scheduling policy, priority scheme, resource monitoring, and resource management <sup>2</sup>  <br />
