@@ -31,7 +31,7 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 2. Create a new user by navigating to the Create User tab<br />
  * The HTCondor Submit directory field should contain the absolute path to the HTCondor submit node directory that you will be launching jobs from.
  * This must be the **full** path<br />
- * For example, the path would be '/home/your-username' if the account on the submit node is named you-username and you intend to launch jobs from your home directory
+ * ie. the path would be '/home/your-username' if the account on the submit node is named you-username and you intend to launch jobs from your home directory
 3. Logout of admin, and log in as the newly created user
 
 # Using Squall to Create Condor Submission Files<br />
@@ -39,11 +39,10 @@ Note: All names given to objects using Squall must be unique otherwise they will
 
 ## Code (Pre-Processing, Analysis, ect.) <br />
 ### Algorithm
-An Algorithm is an entity describing the computation you intend to be run within a single job. This could be a simulation, pre-processing procedure, or analysis. While an algorithm may be implemented in many ways (differences in programming language, different optimization routines for a common cost function, ect.), these implementation-level differences do not entail different algorithms for sake of organizing ones research using squall. An example of an algorithm could be the LASSO, there are multiple ways to implement this algorithm, each implementation is solving the same problem (down to differences in tuning parameters).
+An Algorithm is an entity describing the computation you intend to be run within a single job. This could be a simulation, pre-processing procedure, or analysis. While an Algorithm may be implemented in many ways (differences in programming language, different optimization routines for a common cost function, ect.), these implementation-level differences do not entail different Algorithms for sake of organizing ones research using squall. An example of an Algorithm could be the LASSO, there are many ways to implement this optimization problem, but each implementation is solving the same problem (down to differences in tuning parameters). This entity is purely organizational with the intent of linking comparable results run with different implementations, comparing the differences (iterations, objective function values, ect.) of different optimization routines, or differentiating between results run with different versions of an analysis (in the rare case that early versions of your code have bugs and the results need be disregarded).
 
 1. Give the Algorithm a name, description (optional), and tags (optional)
- * This entity purely organizational and will help keep track of the computations run and results collected
-2. Submit your algorithm
+2. Submit your Algorithm
 
 ### Implementation 
 As described in the Algorithm section, an Implementation is the entity which embodies the code (specific implementation of an algorithm) that will be executed for each job.
@@ -53,24 +52,22 @@ As described in the Algorithm section, an Implementation is the entity which emb
  * For UW-Madison CHTC users, we recommend hosting your code on the SQUID proxy. Instructions for putting files on SQUID can be found [here](http://chtc.cs.wisc.edu/file-avail-squid.shtml)
  * This URL must point to a [tar.gz](http://www.simplehelp.net/2008/12/15/how-to-create-and-extract-zip-tar-targz-and-tarbz2-files-in-linux/) file, which will be un-tarred behind the scenes by Squall's wrapper scripts
 3. Provide the path to a setup shell script (optional), which will be sourced to modify the environment prior to execution of the executable
+ * Can be used to move files around from the untarred source and set environment variables
+ * ie. a setup script could be used to set the environment variables needed to run compiled matlab code with the runtime environment
  * The path provided must point to the location of the setup script within your source code directory
- * i.e. if your un-tarred source code directory was named MyCode and the setup script contained in the top level was named setup.sh the provided path would be 'MyCode/setup.sh'
-be run before the executable and used to setup the runtime environment
- * Can be used to move files around from the untarred source 
- * Can be used to setup environment variables
- * i.e. a setup script may be used to setup the environment variables needed to run compiled matlab code with the runtime environment
-4. Add a path to the executable file that will be used 
- * If you are using MATLAB, an example of the executable would be the compiled MATLAB code. Note that code must be compiled before submitting it to Squall.
- * This should be the path to the executable relative to the level above the source code directory (see setup.sh example)
+ * ie. if your un-tarred source code directory was named MyCode and the setup script contained in the top level was named setup.sh, the provided path would be 'MyCode/setup.sh'
+4. Add a path to the executable file that will run your computation
+ * This should be the path to the executable relative to the level above the source code directory (see setup script example above)
+ * If you are using MATLAB, an example of the executable would be the compiled MATLAB code. Note that this code must be compiled and present in your source directory prior to submitting it via Squall
+ * For more information about compiling your code and designing your executable to cooperate with Squall and the execute node, see 'writing analyses for HTCondor'
 5. Provide a name and description (optional) along with any tags (optional) you'd like
-6. Submit Implementation 
+6. Submit the Implementation 
 
 ## Data <br />
 ### Data Collection
-A data collection contains multiple data sets. 
+A Data Collection is an organizational entity containing multiple data sets with a common tie. In the context of fMRI analysis, these could be a collection of scans from a single study, each from a different subject. These scans may be processed independently, but a link is necessary to track provenance. Another relevant example in the field of machine learning includes a collection of design matrices derived from a single data set using different pre-processing or feature extraction methods. Like the Algorithm entity, this is purely an organization entity used to link data with a common source.
 
-1. Give the data collection a name, description (optional), and tags (optional)
- * This is for your own organization
+1. Provide a name, description (optional), and tags (optional) for the Data Collection
 2. Submit data collection 
 
 ### Data Sets
