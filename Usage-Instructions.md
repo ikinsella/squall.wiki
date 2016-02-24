@@ -116,7 +116,7 @@ Use Squall to generate the Condor launch files, with the specified batch informa
  * Squall will provide the DAG in the top level of the files
 
 ## Tags
-Tags are used to add meta-data to other objects and link otherwise unrelated objects together. The intent is for the use tags to serve as a means to provide additional, easily query-able to results in a database generated using entities with a particular tag.
+Tags are used to add meta-data to other objects and link otherwise unrelated objects together. The intent is for the use tags to serve as a means to provide an additional, easily query-able field to results in the database.
 
 1. Provide the name of the tag
 2. Submit 
