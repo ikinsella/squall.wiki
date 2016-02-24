@@ -129,9 +129,11 @@ Tags are used to add meta-data to other objects and link otherwise unrelated obj
 4. Submit
  * These results are now in the database and can be queried
 
-# Writing a Params file: instructions courtesy of crcox's [condortools](https://github.com/crcox/condortools) repo
+# Writing a Params file
+Example courtesy of crcox's [condortools](https://github.com/crcox/condortools) repo:
+Submitting the params file `example.yaml`
 ```yaml
-# stub.yaml
+# example.yaml
 A: 1
 B: 2
 C: [1,2]
@@ -143,23 +145,19 @@ ExpandFields:
     - E
 ```
 
-into:
+Will create a batch consisting of 6 jobs with the following params:
 
 ```yaml
-# master.json
---- A: 1, B: 2, C: 1, D: 3, E: 1, F: [7, 8, 9]
---- A: 1, B: 2, C: 2, D: 4, E: 1, F: [7, 8, 9]
---- A: 1, B: 2, C: 1, D: 3, E: 2, F: [7, 8, 9]
---- A: 1, B: 2, C: 2, D: 4, E: 2, F: [7, 8, 9]
---- A: 1, B: 2, C: 1, D: 3, E: 3, F: [7, 8, 9]
---- A: 1, B: 2, C: 2, D: 4, E: 3, F: [7, 8, 9]
+--- A: 1, B: 2, C: 1, D: 3, E: 1, F: [7, 8, 9] # Job 1
+--- A: 1, B: 2, C: 2, D: 4, E: 1, F: [7, 8, 9] # Job 2
+--- A: 1, B: 2, C: 1, D: 3, E: 2, F: [7, 8, 9] # Job 3
+--- A: 1, B: 2, C: 2, D: 4, E: 2, F: [7, 8, 9] # Job 4
+--- A: 1, B: 2, C: 1, D: 3, E: 3, F: [7, 8, 9] # Job 6
+--- A: 1, B: 2, C: 2, D: 4, E: 3, F: [7, 8, 9] # Job 6
 ```
 
-using:
+In `example.yaml`, I am specifying a scheme that involves several parameters. I am saying: "For all jobs, `A=1` and `B=2`, and `F=[7,8,9]`. Each job will get additionally some combination of `C`, `D`, and `E`, and that is defined by the (cryptic) `ExpandFields` special parameter.  In particular, `C` and `D` are linked such that some jobs will get `C=1` and `D=3`, while others will get `C=2` and `D=4`. `E` is not linked with anything, so it should be crossed with `[C,D]` (which are linked, and so can be considered as a set)".
 
-`./expandStub_yaml.py stub.yaml`
-
-In `stub.yaml`, I am specifying a scheme that involves several parameters. I am saying: "For all jobs, `A=1` and `B=2`, and `F=[7,8,9]`. Each job will get additionally some combination of `C`, `D`, and `E`, and that is defined by the (cryptic) `ExpandFields` special parameter.  In particular, `C` and `D` are linked such that some jobs will get `C=1` and `D=3`, while others will get `C=2` and `D=4`. `E` is not linked with anything, so it should be crossed with `[C,D]` (which are linked, and so can be considered as a set)".
 # Writing Analyses For Squall & Condor
 providing info on how to write code to play nicely with this system
 
