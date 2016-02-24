@@ -15,5 +15,3 @@ To develop for this project, first clone the repository. To clone the repository
 Then, in your desired folder, type ‘git clone’ followed by the address of the repo you cloned.  After that make a branch and do your development.  When you are finished with your development submit a pull request so your code can be reviewed. 
 
 ![](https://github.com/ikinsella/squall/blob/master/images/PullRequest.png)
-
-##Our Philosophy (maybe)
