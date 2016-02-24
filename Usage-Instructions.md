@@ -47,7 +47,7 @@ An Algorithm is an entity describing the computation you intend to be run within
 ### Implementation 
 As described in the Algorithm section, an Implementation is the entity which embodies the code (specific implementation of an algorithm) that will be executed for each job.
 
-1. Give the Implementation a name and select the parent algorithm to which it will be linked
+1. Give the Implementation a name and select the parent Algorithm to which it will be linked
 2. Provide a URL to downloadable source code tarball
  * For UW-Madison CHTC users, we recommend hosting your code on the SQUID proxy. Instructions for putting files on SQUID can be found [here](http://chtc.cs.wisc.edu/file-avail-squid.shtml)
  * This URL must point to a [tar.gz](http://www.simplehelp.net/2008/12/15/how-to-create-and-extract-zip-tar-targz-and-tarbz2-files-in-linux/) file, which will be un-tarred behind the scenes by Squall's wrapper scripts
@@ -55,7 +55,7 @@ As described in the Algorithm section, an Implementation is the entity which emb
  * Can be used to move files around from the untarred source and set environment variables
  * ie. a setup script could be used to set the environment variables needed to run compiled matlab code with the runtime environment
  * The path provided must point to the location of the setup script within your source code directory
- * ie. if your un-tarred source code directory was named MyCode and the setup script contained in the top level was named setup.sh, the provided path would be 'MyCode/setup.sh'
+ * ie. if your un-tarred source code directory was named 'MyCode' and the setup script contained in the top level was named 'setup.sh', the provided path would be 'MyCode/setup.sh'
 4. Add a path to the executable file that will run your computation
  * This should be the path to the executable relative to the level above the source code directory (see setup script example above)
  * If you are using MATLAB, an example of the executable would be the compiled MATLAB code. Note that this code must be compiled and present in your source directory prior to submitting it via Squall
@@ -71,25 +71,25 @@ A Data Collection is an organizational entity containing multiple data sets with
 2. Submit data collection 
 
 ### Data Sets
-Data sets are pre-processed patient data to be analyzed. <br />
+A Data Set is an entity describing the data, contained in one or more files, on which the analysis of a single job will be performed. These files must be transported to the submit node in order to perform computation and can be of any format that your code uses. <br />
 
-1. Give the Data Set a unique name and select the associated data collection
-2. Provide URL(s) to data files on the SQUID proxy 
+1. Provide a name for the Data Set and select the parent Data Collection to which it will be linked
+2. Provide URL(s) to the data files on the SQUID proxy 
  * See HTC's instructions for putting files on [SQUID](http://chtc.cs.wisc.edu/file-avail-squid.shtml)
- * URL(s) to data sets must be to the data file, **not** a tar, zip, or directory (i.e. one URL per data set)
-3. Add a description for the data set, and any associated tags you'd like
-4. Submit data set
+ * URL(s) to data sets must be to the data file, **not** a tar, zip, or directory (one URL per data file)
+3. Add a description for the Data Set (optional), and any associated tags (optional) you'd like
+4. Submit the Data Set
 
 ## Experiment <br />
-An experiment is a group of data collections which can have multiple algorithms operating on them.
+An experiment is another organizational afforded to researchers in order to ease the analysis of all the results belonging to a specific project. For this reason, a Experiment is an umbrella term containing any number of Data Collections, Data Sets, Algorithms, and Implementations. For instance, an Experiment may consist of a cognitive neuroscientists trying out many analysis techniques (Algorithms) on a single set of scans (Data Collection), an applied mathematician evaluating the performance of different optimization routines (Implementations) for a single problem (Algorithm) under many different circumstances (Data Collections), or even a data scientist benchmarking the results of many different analyses (Algorithms) across a corpus of Data Collections.
 
 1. Give the Experiment a name
 2. Add associated Data Collections and Algorithms to the Experiment
-3. Add a description for the experiment and added any tags you'd like
-4. Submit 
+3. Add a description (optional) to the Experiment and add any tags (optional) you'd like
+4. Submit the Experiment
 
 ## Batch<br />
-A batch is an experiment with a list of parameters which are to be used with each algorithm for each data set.  
+A Batch is an experiment with a list of parameters which are to be used with each algorithm for each data set.  
 
 ### Create a Batch
 1. Name the batch
@@ -133,3 +133,7 @@ In this scenario, one of your URLs would be to runtime environment for this code
  * HTC's instructions for [MATLAB jobs](http://chtc.cs.wisc.edu/matlab-jobs.shtml)
  * HTC's instructions for [R jobs](http://chtc.cs.wisc.edu/MATLABandR.shtml) 
  * HTC's instructions for [Python jobs](http://chtc.cs.wisc.edu/python-jobs.shtml) 
+
+ * How to read in params
+ * params provided in params.json and should be read in (python dict / matlab struct)
+ * Suggestions: read in the data files name(s) from params to avoid hard coding anything in 
