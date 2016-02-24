@@ -9,8 +9,8 @@ This page provides instructions on how to use Squall to create HTCondor batches,
  * [Batch](#batch)
  * [Tags](#tags)
 * [Submitting Results to Squall](#submitting-results-to-squall)
-* [Specifying Parameters for a Batch](#Specifying-Parameters-for-a-Batch)
-* [Writing Analyses For Squall & Condor](#Writing-Analyses-For-Squall-&-Condor)
+* [Specifying Parameters for a Batch](#specifying-parameters-for-a-batch)
+* [Writing Analyses For Squall & Condor](#writing-analyses-for-squall-&-condor)
 
 # Running Squall Locally*
 1. From the command line clone the repository 
