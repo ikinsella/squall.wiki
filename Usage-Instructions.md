@@ -127,7 +127,7 @@ Tags are used to add meta-data to other objects and link otherwise unrelated obj
 
 1. Return to Squall and navigate to the Batch page
 2. Under 'Upload Results' select the batch which these results correspond to
-3. Upload the associated JSON results returned from HTCondor
+3. Upload the associated [JSON](https://en.wikipedia.org/wiki/JSON) results returned from HTCondor
 4. Submit
  * These results are now in the database and can be queried
 
