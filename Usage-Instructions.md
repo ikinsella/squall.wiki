@@ -133,6 +133,7 @@ Tags are used to add meta-data to other objects and link otherwise unrelated obj
 The parameters which specify the schema of a parameter sweep are uploaded when creating a batch. The uploaded parameters file must be specified in a valid [YAML](https://en.wikipedia.org/wiki/YAML) file (.yaml or .yml) following the format described below. Squall will parse the specified paramters into individual [JSON](https://en.wikipedia.org/wiki/JSON) files, specifically named `params.json`, which will be delivered to the top level directory on the execute node for each job. The executable for a Job should make use of these parameters by explicitly reading and parsing `params.json`. For example, in Python the executable should utilize the [json](https://docs.python.org/2/library/json.html) module to read the params into a dictionary. Similarly, for MATLAB the executable should use a tool like [JSONlab](http://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab--a-toolbox-to-encode-decode-json-files) to load the parameters into a struct.
 
 Uploaded parameter files should be structured following this example (courtesy of crcox's [condortools](https://github.com/crcox/condortools) repo):
+
 Submitting the params file `example.yaml` will create a Batch consisting of six Jobs.
 
 `example.yaml` uploaded by the user when creating a Batch: 
@@ -173,6 +174,7 @@ ExpandFields:
 In `example.yaml`, a sweep scheme that involves several parameters (A-F) is being specified. More concretely, `example.yaml` dictates that for all jobs `A=1`, `B=2`, and `F=[7,8,9]`. Additionally, each job will get some combination of `C`, `D`, and `E` as defined by the `ExpandFields` special parameter.  In particular, `C` and `D` are linked such that some jobs will get `C=1` and `D=3`, while others will get `C=2` and `D=4`. Note that for a valid schema, all linked parameters must be lists of the same length (in this case 2). `E` is not linked with anything, so it should be crossed with `[C,D]` (which are linked, and so can be considered as a set). This creates a total of 6 jobs as there are three values of `E` crossed with two values of the linked parameters `C` and `D` (3*2=6).
 
 # Writing Analyses For Squall & Condor
+TODO:
 providing info on how to write code to play nicely with this system
 
 In this scenario, one of your URLs would be to runtime environment for this code. 
