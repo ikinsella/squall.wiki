@@ -176,7 +176,7 @@ ExpandFields:
 
 In `example.yaml`, a sweep scheme that involves several parameters (A-F) is being specified. More concretely, `example.yaml` dictates that for all jobs `A=1`, `B=2`, and `F=[7,8,9]`. Additionally, each job will get some combination of `C`, `D`, and `E` as defined by the `ExpandFields` special parameter.  In particular, `C` and `D` are linked such that some jobs will get `C=1` and `D=3`, while others will get `C=2` and `D=4`. Note that for a valid schema, all linked parameters must be lists of the same length (in this case 2). `E` is not linked with anything, so it should be crossed with `[C,D]` (which are linked, and so can be considered as a set). This creates a total of 6 jobs as there are three values of `E` crossed with two values of the linked parameters `C` and `D` (3 * 2 = 6).
 
-# Writing Analyses For Squall & Condor
+#Writing Analyses For Squall and Condor
 TODO: provide tips and resources on how to write code to play nicely with this system and HTCondor
 In this scenario, one of your URLs would be to runtime environment for this code. 
  * CHTC's instructions for [MATLAB jobs](http://chtc.cs.wisc.edu/matlab-jobs.shtml)
