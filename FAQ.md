@@ -1,5 +1,8 @@
-### Can I use this for more than just fMRI data?
-Yes, you can use it for any data computation that utilizes a similar workflow.
+### Can I use this application for more than just fMRI data analysis?
+Yes, you can use it for any data computation that utilizes a similar workflow. TODO: explain applicable workflows
+
+### What is a parameter sweep and can use Squall to facilitate workflow deployment for my research?
+TODO add picture and explain the process of a param sweep. Explain how squall is used for the deployment of workflows and what research it may be used for.
 
 ### How can I contribute?
 See [here](https://github.com/ikinsella/squall/wiki/Development-Documentation#how-to-contribute).
