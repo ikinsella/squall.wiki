@@ -9,7 +9,7 @@ This page provides instructions on how to use Squall to create HTCondor batches,
  * [Batch](#batch)
  * [Tags](#tags)
 * [Submitting Results to Squall](#submitting-results-to-squall)
-* [Writing Analyses For Squall & Condor](#Writing Analyses For Squall & Condor)
+* [Writing Analyses For Squall & Condor](#Writing-Analyses-For-Squall-&-Condor)
 
 # Running Squall Locally*
 1. From the command line clone the repository 
@@ -60,7 +60,7 @@ As described in the Algorithm section, an Implementation is the entity which emb
 4. Add a path to the executable file that will run your computation
  * This should be the path to the executable relative to the level above the source code directory (see setup script example above)
  * If you are using MATLAB, an example of the executable would be the compiled MATLAB code. Note that this code must be compiled and present in your source directory prior to submitting it via Squall
- * For more information about compiling your code and designing your executable to cooperate with Squall and the execute node, see [Writing Analyses For Squall & Condor](#Writing Analyses For Squall & Condor)
+ * For more information about compiling your code and designing your executable to cooperate with Squall and the execute node, see [Writing Analyses For Squall & Condor](#Writing-Analyses-For-Squall-&-Condor)
 5. Provide a name and description (optional) along with any tags (optional) you'd like
 6. Submit the Implementation 
 
