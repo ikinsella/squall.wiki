@@ -2,7 +2,7 @@
 
 Welcome to the Squall wiki! 
 
-This wiki includes information on the following areas:
+Topics:
 * [What is Squall?](#what-is-squall)
 * [Motivation](https://github.com/ikinsella/squall/wiki/Motivation)
 * [Usage Instructions](https://github.com/ikinsella/squall/wiki/Usage-Instructions)
