@@ -90,7 +90,7 @@ An experiment is another organizational afforded to researchers in order to ease
 4. Submit the Experiment
 
 ## Batch<br />
-A Batch is an experiment with a list of parameters which are to be used with each algorithm for each data set.  
+A Batch is a collection of jobs which make up a single parameter sweep. A Batch is created with a list of parameters with a list of parameters which are to be used with each algorithm for each data set.  
 
 ### Create a Batch
 1. Name the batch
@@ -129,6 +129,37 @@ Tags are used to add meta-data to other objects and link otherwise unrelated obj
 4. Submit
  * These results are now in the database and can be queried
 
+# Writing a Params file: instructions courtesy of crcox's [condortools](https://github.com/crcox/condortools) repo
+```yaml
+# stub.yaml
+A: 1
+B: 2
+C: [1,2]
+D: [3,4]
+E: [1,2,3]
+F: [7,8,9]
+ExpandFields:
+    - [C,D]
+    - E
+```
+
+into:
+
+```yaml
+# master.json
+--- A: 1, B: 2, C: 1, D: 3, E: 1, F: [7, 8, 9]
+--- A: 1, B: 2, C: 2, D: 4, E: 1, F: [7, 8, 9]
+--- A: 1, B: 2, C: 1, D: 3, E: 2, F: [7, 8, 9]
+--- A: 1, B: 2, C: 2, D: 4, E: 2, F: [7, 8, 9]
+--- A: 1, B: 2, C: 1, D: 3, E: 3, F: [7, 8, 9]
+--- A: 1, B: 2, C: 2, D: 4, E: 3, F: [7, 8, 9]
+```
+
+using:
+
+`./expandStub_yaml.py stub.yaml`
+
+In `stub.yaml`, I am specifying a scheme that involves several parameters. I am saying: "For all jobs, `A=1` and `B=2`, and `F=[7,8,9]`. Each job will get additionally some combination of `C`, `D`, and `E`, and that is defined by the (cryptic) `ExpandFields` special parameter.  In particular, `C` and `D` are linked such that some jobs will get `C=1` and `D=3`, while others will get `C=2` and `D=4`. `E` is not linked with anything, so it should be crossed with `[C,D]` (which are linked, and so can be considered as a set)".
 # Writing Analyses For Squall & Condor
 providing info on how to write code to play nicely with this system
 
