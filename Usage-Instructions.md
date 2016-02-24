@@ -130,9 +130,9 @@ Tags are used to add meta-data to other objects and link otherwise unrelated obj
  * These results are now in the database and can be queried
 
 # Specifying Parameters for a Batch
-The parameters which specify the schema of a parameter sweep are uploaded when creating a batch. The uploaded parameters file must be specified in a valid [YAML](https://en.wikipedia.org/wiki/YAML) file (.yaml or .yml) following the format described below. Squall will parse the specified paramters into individual JSON file, specifically named `params.json`, which will be delivered to the top level directory on the execute node for each job. The executable for a Job may make use of these parameters by explicitly reading and parsing `params.json`.
+The parameters which specify the schema of a parameter sweep are uploaded when creating a batch. The uploaded parameters file must be specified in a valid [YAML](https://en.wikipedia.org/wiki/YAML) file (.yaml or .yml) following the format described below. Squall will parse the specified paramters into individual [JSON](https://en.wikipedia.org/wiki/JSON) files, specifically named `params.json`, which will be delivered to the top level directory on the execute node for each job. The executable for a Job should make use of these parameters by explicitly reading and parsing `params.json`. For example, in Python the executable should utilize the [json](https://docs.python.org/2/library/json.html) module to read the params into a dictionary. Similarly, for MATLAB the executable should use a tool like [JSONlab](http://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab--a-toolbox-to-encode-decode-json-files) to load the parameters into a struct.
 
-Example courtesy of crcox's [condortools](https://github.com/crcox/condortools) repo:
+Uploaded parameter files should be structured following this example (courtesy of crcox's [condortools](https://github.com/crcox/condortools) repo):
 Submitting the params file `example.yaml` will create a Batch consisting of six Jobs.
 
 `example.yaml` uploaded by the user when creating a Batch: 
