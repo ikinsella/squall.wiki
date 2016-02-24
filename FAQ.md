@@ -1,5 +1,5 @@
 ### Can I use this application for more than just fMRI data analysis?
-Yes, you can use it for any data computation that utilizes a similar workflow.
+Yes, you can use it for any computation that utilizes a similar workflow.
 
 ### Can I use Squall to facilitate workflow deployment for my research?
 TODO: explain applicable workflows
