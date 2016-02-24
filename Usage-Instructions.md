@@ -9,6 +9,7 @@ This page provides instructions on how to use Squall to create HTCondor batches,
  * [Batch](#batch)
  * [Tags](#tags)
 * [Submitting Results to Squall](#submitting-results-to-squall)
+* [Writing Analyses For Squall & Condor](#Writing Analyses For Squall & Condor)
 
 # Running Squall Locally*
 1. From the command line clone the repository 
@@ -59,7 +60,7 @@ As described in the Algorithm section, an Implementation is the entity which emb
 4. Add a path to the executable file that will run your computation
  * This should be the path to the executable relative to the level above the source code directory (see setup script example above)
  * If you are using MATLAB, an example of the executable would be the compiled MATLAB code. Note that this code must be compiled and present in your source directory prior to submitting it via Squall
- * For more information about compiling your code and designing your executable to cooperate with Squall and the execute node, see 'writing analyses for HTCondor'
+ * For more information about compiling your code and designing your executable to cooperate with Squall and the execute node, see [Writing Analyses For Squall & Condor](#Writing Analyses For Squall & Condor)
 5. Provide a name and description (optional) along with any tags (optional) you'd like
 6. Submit the Implementation 
 
@@ -115,7 +116,7 @@ Use Squall to generate the Condor launch files, with the specified batch informa
  * Squall will provide the DAG in the top level of the files
 
 ## Tags
-Tags are used to add meta-data to other objects. 
+Tags are used to add meta-data to other objects and link otherwise unrelated objects together. The intent is for the use tags to serve as a means to provide additional, easily query-able to results in a database generated using entities with a particular tag.
 
 1. Provide the name of the tag
 2. Submit 
@@ -128,12 +129,19 @@ Tags are used to add meta-data to other objects.
 4. Submit
  * These results are now in the database and can be queried
 
+# Writing Analyses For Squall & Condor
+providing info on how to write code to play nicely with this system
 
 In this scenario, one of your URLs would be to runtime environment for this code. 
  * HTC's instructions for [MATLAB jobs](http://chtc.cs.wisc.edu/matlab-jobs.shtml)
  * HTC's instructions for [R jobs](http://chtc.cs.wisc.edu/MATLABandR.shtml) 
  * HTC's instructions for [Python jobs](http://chtc.cs.wisc.edu/python-jobs.shtml) 
-
- * How to read in params
+ * Tips on compiling code/structuring directory for easy execution
+ * How to read in params...
  * params provided in params.json and should be read in (python dict / matlab struct)
  * Suggestions: read in the data files name(s) from params to avoid hard coding anything in 
+ * read out all data in a sinlge json file specifically names results.json
+ * other files generated will be transfered back for manual collection, but not automatically aggregated 
+ * if no results are to be put in json an empty file must be written out otherwise the lack of a file named results.json will signal that a job failed and halt the aggregation process.
+ * suggest an intuitive structure for resutls as this is what you will be querying against in MongoDB ... fate in own hands...
+ * always run a small test pilot jobs first to make sure everything in your code is working before deploying a large sweep... bugs happen to all of us but clean up can be a pain
