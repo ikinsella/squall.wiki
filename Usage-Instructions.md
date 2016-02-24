@@ -96,40 +96,42 @@ A Batch is a collection of jobs which make up a single parameter sweep. A Batch 
 1. Name the batch
 2. Provide associated Experiment, Implementation, and Data Set
  * If you want to run multiple data sets or implementations, then additional batches will have to be created
-3. Submit a parameter file
- * The parameters specified here are used on the implementation of an algorithm
- * Must be .yaml or .yml
- * See example of .yaml file [here](https://github.com/crcox/condortools)
-4. Specify the minimum memory per job and the minimum disk space per job
- * If you are unsure on these numbers run a sample job and check the disk usage ([instructions here](http://chtc.cs.wisc.edu/check-quota.shtml))  to refine your estimate 
-5. Check Flock if you wish to expand the pool of resources to the entire UW resource pool instead of just the CHTC pool
-6. Check Glide to expand pool to search the whole Open Science Grid
-7. Add description and tags
+3. Submit a [parameter file](#Specifying-Parameters-for-a-Batch)
+ * File must have the extensions: `.yaml` or `.yml`
+4. Specify the minimum required memory and disk space needed to successfully complete each job
+ * To obtain good approximations of these requirements, run a sample job and check the disk usage ([instructions here](http://chtc.cs.wisc.edu/check-quota.shtml))  to refine your estimate 
+5. Check Flock if you wish to expand the pool of available resources beyond the CHTC pool to other HTCondor pools within the UW Grid
+ * Good for jobs that run ~8 hours or less
+6. Check Glide to expand pool of available resources to the entire Open Science Grid
+ * Good for jobs that run ~4 hours or less
+ * Note: If you intend on using a shared file system to deliver data rather than the SQUID proxy (for privacy reasons), you should **NOT** Flock or Glide your Batch
+7. Add a description (optional) to the Batch and add any Tags (optional) you'd like
+8. Submit the Batch
 
 ### Download Launch Files 
-Use Squall to generate the Condor launch files, with the specified batch information. 
+Use Squall to generate the Condor launch files, with the specified Batch information. 
 
 1. Select the batch whose launch files you want 
- * Make sure you are logged in as the user you plan on actually launching the batch on HTCondor as, this is because the files generated will use the HTCondor directory associated with the logged in user
-2. Log in to HTCondor, unpack the files, and launch the jobs
+ * Make sure you are logged in as the user you plan on launching the batch on HTCondor as, this is because the files generated will use the HTCondor directory associated with the logged in user
+2. SSH to your HTCondor submit node, unpack the files, and launch the jobs
  * See HTC's instructions for submitting jobs via a [DAG](http://research.cs.wisc.edu/htcondor/manual/current/2_10DAGMan_Applications.html#SECTION003104000000000000000)
- * Squall will provide the DAG in the top level of the files
+ * Squall will provide the DAG in the top level of the files called `sweep.dag`
 
 ## Tags
-Tags are used to add meta-data to other objects and link otherwise unrelated objects together. The intent is for the use tags to serve as a means to provide an additional, easily query-able field to results in the database.
+Tags are used to add meta-data to other objects and link otherwise unrelated objects together. The intent is for the use Tags to serve as a means to provide an additional, easily query-able field to results in the database.
 
-1. Provide the name of the tag
-2. Submit 
+1. Provide the name of the Tag
+2. Submit the Tag
 
 # Submitting Results to Squall
 
 1. Return to Squall and navigate to the Batch page
 2. Under 'Upload Results' select the batch which these results correspond to
-3. Upload the associated **JSON** results returned from HTCondor
+3. Upload the associated JSON results returned from HTCondor
 4. Submit
  * These results are now in the database and can be queried
 
-# Specifying Parameters for a Batch
+#Specifying Parameters for a Batch
 The parameters which specify the schema of a sweep are uploaded when creating a batch. The uploaded parameters file must be specified in a valid [YAML](https://en.wikipedia.org/wiki/YAML) file (.yaml or .yml) following the format described below. Squall will parse the specified paramters into individual [JSON](https://en.wikipedia.org/wiki/JSON) files, specifically named `params.json`, which will be delivered to the top level directory on the execute node for each job. The executable for a Job should make use of these parameters by explicitly reading and parsing `params.json`. For example, in Python the executable should utilize the [json](https://docs.python.org/2/library/json.html) module to read the params into a dictionary. Similarly, for MATLAB the executable should use a tool like [JSONlab](http://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab--a-toolbox-to-encode-decode-json-files) to load the parameters into a struct.
 
 Uploaded parameter files should be structured following this example (courtesy of crcox's [condortools](https://github.com/crcox/condortools) repo):
@@ -171,16 +173,14 @@ ExpandFields:
 }
 ```
 
-In `example.yaml`, a sweep scheme that involves several parameters (A-F) is being specified. More concretely, `example.yaml` dictates that for all jobs `A=1`, `B=2`, and `F=[7,8,9]`. Additionally, each job will get some combination of `C`, `D`, and `E` as defined by the `ExpandFields` special parameter.  In particular, `C` and `D` are linked such that some jobs will get `C=1` and `D=3`, while others will get `C=2` and `D=4`. Note that for a valid schema, all linked parameters must be lists of the same length (in this case 2). `E` is not linked with anything, so it should be crossed with `[C,D]` (which are linked, and so can be considered as a set). This creates a total of 6 jobs as there are three values of `E` crossed with two values of the linked parameters `C` and `D` (3*2=6).
+In `example.yaml`, a sweep scheme that involves several parameters (A-F) is being specified. More concretely, `example.yaml` dictates that for all jobs `A=1`, `B=2`, and `F=[7,8,9]`. Additionally, each job will get some combination of `C`, `D`, and `E` as defined by the `ExpandFields` special parameter.  In particular, `C` and `D` are linked such that some jobs will get `C=1` and `D=3`, while others will get `C=2` and `D=4`. Note that for a valid schema, all linked parameters must be lists of the same length (in this case 2). `E` is not linked with anything, so it should be crossed with `[C,D]` (which are linked, and so can be considered as a set). This creates a total of 6 jobs as there are three values of `E` crossed with two values of the linked parameters `C` and `D` (3 * 2 = 6).
 
 # Writing Analyses For Squall & Condor
-TODO:
-providing info on how to write code to play nicely with this system
-
+TODO: provide tips and resources on how to write code to play nicely with this system and HTCondor
 In this scenario, one of your URLs would be to runtime environment for this code. 
- * HTC's instructions for [MATLAB jobs](http://chtc.cs.wisc.edu/matlab-jobs.shtml)
- * HTC's instructions for [R jobs](http://chtc.cs.wisc.edu/MATLABandR.shtml) 
- * HTC's instructions for [Python jobs](http://chtc.cs.wisc.edu/python-jobs.shtml) 
+ * CHTC's instructions for [MATLAB jobs](http://chtc.cs.wisc.edu/matlab-jobs.shtml)
+ * CHTC's instructions for [R jobs](http://chtc.cs.wisc.edu/MATLABandR.shtml) 
+ * CHTC's instructions for [Python jobs](http://chtc.cs.wisc.edu/python-jobs.shtml) 
  * Tips on compiling code/structuring directory for easy execution
  * How to read in params...
  * params provided in params.json and should be read in (python dict / matlab struct)
