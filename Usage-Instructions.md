@@ -158,14 +158,12 @@ ExpandFields:
 
 ```json
 # params.json for Job 1
-{
- "A": 1,
+{"A": 1,
  "B": 2,
  "C": 1, 
  "D": 3, 
  "E": 1, 
- "F": [7, 8, 9]
-}
+ "F": [7, 8, 9]}
 ```
 
 In `example.yaml`, I am specifying a scheme that involves several parameters. More concretely, `example.yaml` dictates that for all jobs `A=1`, `B=2`, and `F=[7,8,9]`. Each job will get additionally some combination of `C`, `D`, and `E`, and that is defined by the `ExpandFields` special parameter.  In particular, `C` and `D` are linked such that some jobs will get `C=1` and `D=3`, while others will get `C=2` and `D=4`. `E` is not linked with anything, so it should be crossed with `[C,D]` (which are linked, and so can be considered as a set). This creates a total of 6 jobs as there are three values of `E` crossed with two values of the linked parameters `C` and `D` (3*2=6).
