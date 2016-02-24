@@ -1,3 +1,4 @@
+[Home]
 [Motivation](https://github.com/ikinsella/squall/wiki/Motivation)<br />
 [Usage Instructions](https://github.com/ikinsella/squall/wiki/Usage-Instructions)<br />
 [Features](https://github.com/ikinsella/squall/wiki/Features)<br />
