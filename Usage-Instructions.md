@@ -130,11 +130,13 @@ Tags are used to add meta-data to other objects and link otherwise unrelated obj
  * These results are now in the database and can be queried
 
 # Specifying Parameters for a Batch
-The parameters which specify how a parameter sweep will be run are specified in the `params.json`
+The parameters which specify the schema of a parameter sweep are uploaded when creating a batch. The uploaded parameters file must be specified in a valid [YAML](https://en.wikipedia.org/wiki/YAML) file (.yaml or .yml) following the format described below. Squall will parse the specified paramters into individual JSON file, specifically named `params.json`, which will be delivered to the top level directory on the execute node for each job. The executable for a Job may make use of these parameters by explicitly reading and parsing `params.json`.
+
 Example courtesy of crcox's [condortools](https://github.com/crcox/condortools) repo:
-Submitting the params file `example.yaml` will create a batch consisting of 6 jobs with the following params:
+Submitting the params file `example.yaml` will create a Batch consisting of six Jobs.
+
+`example.yaml` uploaded by the user when creating a Batch: 
 ```yaml
-# example.yaml
 A: 1
 B: 2
 C: [1,2]
@@ -146,8 +148,8 @@ ExpandFields:
     - E
 ```
 
+`master.yaml` summary of all Jobs in the Batch:
 ```yaml
-# master.yaml
 --- A: 1, B: 2, C: 1, D: 3, E: 1, F: [7, 8, 9] # Job 1
 --- A: 1, B: 2, C: 2, D: 4, E: 1, F: [7, 8, 9] # Job 2
 --- A: 1, B: 2, C: 1, D: 3, E: 2, F: [7, 8, 9] # Job 3
@@ -156,17 +158,19 @@ ExpandFields:
 --- A: 1, B: 2, C: 2, D: 4, E: 3, F: [7, 8, 9] # Job 6
 ```
 
+`params.json` file delivered to Job 1:
 ```json
-# params.json for Job 1
-{"A": 1,
+{
+ "A": 1,
  "B": 2,
  "C": 1, 
  "D": 3, 
  "E": 1, 
- "F": [7, 8, 9]}
+ "F": [7, 8, 9]
+}
 ```
 
-In `example.yaml`, I am specifying a scheme that involves several parameters. More concretely, `example.yaml` dictates that for all jobs `A=1`, `B=2`, and `F=[7,8,9]`. Each job will get additionally some combination of `C`, `D`, and `E`, and that is defined by the `ExpandFields` special parameter.  In particular, `C` and `D` are linked such that some jobs will get `C=1` and `D=3`, while others will get `C=2` and `D=4`. `E` is not linked with anything, so it should be crossed with `[C,D]` (which are linked, and so can be considered as a set). This creates a total of 6 jobs as there are three values of `E` crossed with two values of the linked parameters `C` and `D` (3*2=6).
+In `example.yaml`, a sweep scheme that involves several parameters (A-F) is being specified. More concretely, `example.yaml` dictates that for all jobs `A=1`, `B=2`, and `F=[7,8,9]`. Additionally, each job will get some combination of `C`, `D`, and `E` as defined by the `ExpandFields` special parameter.  In particular, `C` and `D` are linked such that some jobs will get `C=1` and `D=3`, while others will get `C=2` and `D=4`. Note that for a valid schema, all linked parameters must be lists of the same length (in this case 2). `E` is not linked with anything, so it should be crossed with `[C,D]` (which are linked, and so can be considered as a set). This creates a total of 6 jobs as there are three values of `E` crossed with two values of the linked parameters `C` and `D` (3*2=6).
 
 # Writing Analyses For Squall & Condor
 providing info on how to write code to play nicely with this system
