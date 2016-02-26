@@ -25,7 +25,7 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 <br />`python manage.py createdb` (first time only)
 <br />`python manage.py runserver`
 6. Open Chrome and navigate to localhost (http://127.0.0.1:5000/)
-<br /><br />* You must use a Unix based OS
+<br /><br />* You must use a [Unix] (http://www.ee.surrey.ac.uk/Teaching/Unix/unixintro.html) based OS
 
 # Logging in and Creating a User
 1. Log in with the username 'admin' and the password 'password'
