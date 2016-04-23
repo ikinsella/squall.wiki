@@ -37,11 +37,14 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 3. Logout of admin, and log in as the newly created user
 
 # Using Squall to Create Condor Submission Files<br />
+## Overview and philosophy of squall
+Squall unravels the tangle of code and data that goes into developing and assessing potentially novel and ground-breaking algorithms on real-world problems by imposing a structure of abstractions on the front end that map into a database on the back-end. The major organizational elements of this structure are Algorithms, Datasets, and Experiments. In turn, Algorithms may have various Implementations, and Experiments may contain many individual analyses (alternatively referred to as "jobs") which are dispatched in Batches. Let's break down each of these elements in turn.
+
 Note: All names given to objects using Squall must be unique otherwise they will not be accepted
 
 ## Code (Pre-Processing, Analysis, ect.) <br />
 ### Algorithm
-An Algorithm is an entity describing the computation you intend to be run within a single job. This could be a simulation, pre-processing procedure, or analysis. While an Algorithm may be implemented in many ways (differences in programming language, different optimization routines for a common cost function, ect.), these implementation-level differences do not entail different Algorithms for sake of organizing ones research using squall. An example of an Algorithm could be the LASSO, there are many ways to implement this optimization problem, but each implementation is solving the same problem (down to differences in tuning parameters). This entity is purely organizational with the intent of linking comparable results run with different implementations, comparing the differences (iterations, objective function values, ect.) of different optimization routines, or differentiating between results run with different versions of an analysis (in the rare case that early versions of your code have bugs and the results need be disregarded).
+In squall, an Algorithm is label that relates a set of Implementations. This means that an Algorithm does not point to a particular piece of code, but rather defines a bin that certain pieces of code can be placed in to. An obvious use-case of this abstraction would be an experiment intending to evaluate several implementations of several algorithms against a series of benchmark datasets. Results could be queried by Algorithm to receive information about all implementations at once. It's important to keep in mind, though, that an Algorithm is simply a label that relates a set of Implementations, and an Implementation can be any piece of executable code. It is completely up to the user how Implementations will be organized into Algorithms.
 
 1. Give the Algorithm a name, description (optional), and tags (optional)
 2. Submit your Algorithm
