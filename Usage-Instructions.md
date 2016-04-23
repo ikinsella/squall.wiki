@@ -44,13 +44,13 @@ Note: All names given to objects using Squall must be unique otherwise they will
 
 ## Code (Pre-Processing, Analysis, ect.) <br />
 ### Algorithm
-In squall, an Algorithm is label that relates a set of Implementations. This means that an Algorithm does not point to a particular piece of code, but rather defines a bin that certain pieces of code can be placed in to. An obvious use-case of this abstraction would be an experiment intending to evaluate several implementations of several algorithms against a series of benchmark datasets. Results could be queried by Algorithm to receive information about all implementations at once. It's important to keep in mind, though, that an Algorithm is simply a label that relates a set of Implementations, and an Implementation can be any piece of executable code. It is completely up to the user how Implementations will be organized into Algorithms.
+In squall, an Algorithm is a label that relates a set of Implementations. This means that an Algorithm does not point to a particular piece of code, but rather defines a bin that certain pieces of code can be placed in to. An obvious use-case of this abstraction would be an experiment intending to evaluate several implementations of several algorithms against a series of benchmark datasets. Results could be queried by Algorithm to receive information about all implementations at once. It's important to keep in mind, though, that an Algorithm is simply a label that relates a set of Implementations, and an Implementation can be any piece of executable code. It is completely up to the user how Implementations will be organized into Algorithms.
 
 1. Give the Algorithm a name, description (optional), and tags (optional)
 2. Submit your Algorithm
 
 ### Implementation 
-As described in the Algorithm section, an Implementation is the entity which embodies the code (specific implementation of an algorithm) that will be executed for each job.
+An Implementation points to a piece of code and gives it a handle that can be used to reference it within squall. The piece of code being referenced will contain at least two components: a setup script which can be used to configure the environment on the machine that will execute the code (i.e., an "execute node"), and the executable itself. 
 
 1. Give the Implementation a name and select the parent Algorithm to which it will be linked
 2. Provide a URL to downloadable source code tarball
