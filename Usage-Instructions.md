@@ -23,7 +23,7 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 <br />`source env/bin/activate`
 5. Create database and server
 <br />`python manage.py createdb` (first time only)
-<br />`python manage.py runserver`
+<br />`python manage.py runserver` (This assumes you have a MongoDB server running. Execute `mongod` in a separate terminal to start a MongoDB server on localhost.)
 6. Open Chrome and navigate to localhost (http://127.0.0.1:5000/)
 <br /><br />* You must use a [Unix] (http://www.ee.surrey.ac.uk/Teaching/Unix/unixintro.html) based OS
 
