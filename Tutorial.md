@@ -16,4 +16,4 @@ Now add a new implementation. Add a name and description as above.  Also add the
 The setup scripts field is the location of the setup script after the tar file in untarred. For example, here it would be **bin/setup.sh**. Similarly, the executable would be **bin/executable**.  
 
 <h3>Copying files to the SQUID proxy and submit node</h3>
-The needed files are stored in the Examples folder.  They must be copied to the SQUID proxy server before the dag file is ran.  To do this, on your local machine type scp pathtosquall/Examples/xxx.  Talk about how to tar files and where you get your executable file from
+The needed files are stored in the Examples folder.  They must be copied to the SQUID proxy server before the dag file is ran.  However, first you must tar the files.  For example, if your shell script and executable live in the bin/ folder, then tar them by using the command tar -cvzf MatFib.tar.gz  Next, copy To do this, on your local machine type scp pathtosquall/Examples/xxx.  Talk about how to tar files and where you get your executable file from
