@@ -9,7 +9,7 @@ CreateUser Image
 <h3>Fibonocci sequence tutorial</h3>
 Navigate to the algorithms tab.  Click Add New Algorithm.  Add a name, description, and tags (optional). Click submit.
 
-Algorithm Image.
+![](https://github.com/ikinsella/squall/images/Algorithms.png)
 
 Now add a new implementation. Add a name and description as above.  Also add the above algorithm.  In the URL Forms field add the URL of the tar file which contains both the implementatin and setup script.  In this example the URL Field is **http://proxy.chtc.wisc.edu/SQUID/zjpetersen/MatFib.tar.gz** where MatFib.tar.gz contains both setup.sh (the setup script) and implementation (the matlab implementation of the fibonacci algorithm).  MORE INFO ON HOW TO CREATE THE MATLAB IMPLEMENTATION AND SETUP SCRIPT. 
 
