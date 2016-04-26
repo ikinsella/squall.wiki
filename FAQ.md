@@ -16,6 +16,9 @@ You can ask your questions here on the Github repository and one of us, or maybe
 ### What do I do if I forget my password?
 We currently do not have a method to recover or change forgotten passwords.
 
+### What if my environment is not working?
+One method for working around a broken environment is creating a new environment and trying to reactivate it.
+
 ### How do I learn more about HTCondor?
 The Center of High Throughput Computing (CHTC) has extensive information on HTCondor that you can take a look at [here](https://research.cs.wisc.edu/htcondor/). 
 
