@@ -16,16 +16,43 @@ Now add a new implementation. Add a name and description as above.  Also add the
 
 The setup scripts field is the location of the setup script after the tar file in untarred. For example, here it would be **bin/setup.sh**. Similarly, the executable would be **bin/executable**.  
 
+![](https://github.com/ikinsella/squall/blob/master/images/Implementation.png)
+
 <h4>Data Page</h4>
+Navigate to the data page.  Submit info for a data collection. 
+
+![](https://github.com/ikinsella/squall/blob/master/images/DataCollections.png)
+
+Next, submit info for a data collection.  You will again have to submit the URL for the location of the data set.  In this example it would be **http://proxy.chtc.wisc.edu/SQUID/zjpetersen/dummy.json**.  This data set file isn't used in this case since the analysis for calculating the fibonacci sequence does not have a data set to analyze. (THIS ISN'T VERY HELPFUL FOR A TUTORIAL).
+
+![](https://github.com/ikinsella/squall/blob/master/images/DataSet.png)
 
 <h4>Experiments Page</h4>
-Navigate to the experiments page and add a new experiment.
+Navigate to the experiments page and add a new experiment.  The collection and algorithm should be the one you added previously.  
 
 ![](https://github.com/ikinsella/squall/blob/master/images/Experiments.png)
 
-<h4>Uploading results to Squall database</h4>
+Next click create new batch. The batch name will be the the file name of the zip file that is generated.  As a result, it is recommended to not include spaces in this name.  Select the data set, implementation, and experiment that you created previously for this experiment.  Also select the parameter file to be used.  This file is located somewhere on your local machine.  For this tutorial it is located in squall/Examples/Params/FibProd/FullSweep.yaml.  Since there are 11 values for A and 11 values for B, there will be 121 jobs for HTCondor to run.  Next, specify the disk space and memory to be used.  For this example keep it at the default values.  See the [Usage Instructions](https://github.com/ikinsella/squall/wiki/Usage_Instructions) for more information about when to modify these values. Next select flock and glide if you want to expand the number of machines which your jobs may be ran on (keep them selected here). Click submit
 
+![](https://github.com/ikinsella/squall/blob/master/images/Batch.png)
+
+Click download launch files.  Click submit and a .zip file should be generated. 
+
+![](https://github.com/ikinsella/squall/blob/master/images/zipFile.png)
 
 
 <h3>Copying files to the SQUID proxy and submit node</h3>
-The needed files are stored in the Examples folder.  They must be copied to the SQUID proxy server before the dag file is ran.  However, first you must tar the files.  For example, if your shell script and executable live in the bin/ folder, then tar them by using the command tar -cvzf MatFib.tar.gz  Next, copy To do this, on your local machine type scp pathtosquall/Examples/xxx.  Talk about how to tar files and where you get your executable file from
+Now you must upload all the files you need to HTCondor.  The files are stored in the Examples folder.  They must be copied to the SQUID proxy server before the dag file is ran.  Usually, you must first tar the files.  For example, if your shell script and executable live in the bin/ folder, then tar them by using the command tar -cvzf MatFib.tar.gz However, we have done this for you.  All you must now do is copy the MatFib.tar.gz, dummy.json, and FibonacciBatch.zip files to HTCondor.  To do this, on your local machine type 'scp squall/Examples/Binaries/MatFib.tar.gz squall/Examples/data/dummy.json username@submit-5.chtc.wisc.edu:/squid/username/'. This will copy the necessary files to the squid proxy server.  'scp Downloads/FibonacciBatch.zip username@submit-5.chtc.wisc.edu:/home/username/'.  This will copy the .zip file to your submit node.  **You must be on campus wifi for this to work**.  If you aren't you may first ssh into a Wisc computer and then scp to HTCondor. 
+
+<h3>Submitting jobs to HTCondor</h3>
+Ssh into your HTCondor submit directory with the command ssh username@submit-5.chtc.wisc.edu and enter your password when prompted. You should see your zip file in this directory.  If you don't go back to the previous section and make sure you copied your file correctly.  Now unzip your file with the command 'unzip filename.zip'. Then type 'cd filename'. You will see a folder for each job and also a couple files including 'sweep.dag'.  This is the file that you run.  Do this by typing 'condor_submit_dag sweep.dag'.  It will start running your jobs.  You can check progress with 'condor_q username'.
+
+![](https://github.com/ikinsella/squall/blob/master/images/runningJobs.png)
+
+<h3>Submitting results file to Squall database</h3>
+Once condor has finished its analysis it will produce a results.json file.  This is what you want to give back to the squall database.  Do this by again doing a secure copy.  For example, if you are back on your local machine type: 'scp username@submit-5.chtc.wisc.edu path/to/results.json /home/user/Desktop/'.  Now navigate back to Squall and go to the experiments page.  Click 'upload results'.  Submit the results.json file.  
+
+![](https://github.com/ikinsella/squall/blob/master/images/runningJobs.png)
+
+<h3>Query your results</h3>
+
