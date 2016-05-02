@@ -38,7 +38,7 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 # Logging in and Creating a User
 1. Log in with the username 'admin' and the password 'password'
  * Note: The default admin username and password can be changed by editing line 73 of manage.py
-2. Create a new user by navigating to the Create User tab<br />
+2. Create a new user by navigating to the 'Users' tab and selecting the 'Create New User' option<br />
  * The HTCondor Submit directory field should contain the absolute path to the HTCondor submit node directory that you will be launching jobs from.
  * This must be the **full** path<br />
  * ie. the path would be '/home/your-username' if the account on the submit node is named you-username and you intend to launch jobs from your home directory
@@ -54,13 +54,13 @@ Note: All names given to objects using Squall must be unique otherwise they will
 ### Algorithm
 In squall, an Algorithm is a label that relates a set of Implementations. This means that an Algorithm does not point to a particular piece of code, but rather defines a bin that certain pieces of code can be placed in to. An obvious use-case of this abstraction would be an experiment intending to evaluate several implementations of several algorithms against a series of benchmark datasets. Results could be queried by Algorithm to receive information about all implementations at once. It's important to keep in mind, though, that an Algorithm is simply a label that relates a set of Implementations, and an Implementation can be any piece of executable code. It is completely up to the user how Implementations will be organized into Algorithms.
 
-1. Give the Algorithm a name, description (optional), and tags (optional)
+1. Fill out the Algorithm a name, description (optional), and tags (optional) fields
 2. Submit your Algorithm
 
 ### Implementation 
 An Implementation points to a piece of code and gives it a handle that can be used to reference it within squall. The piece of code being referenced will contain at least two components: a setup script which can be used to configure the environment on the machine that will execute the code (i.e., an "execute node"), and the executable itself. 
 
-1. Give the Implementation a name and select the parent Algorithm to which it will be linked
+1. Fill out the Implementation name field and select the parent Algorithm to which it will be linked
 2. Provide a URL to downloadable source code tarball
  * For UW-Madison CHTC users, we recommend hosting your code on the SQUID proxy. Instructions for putting files on SQUID can be found [here](http://chtc.cs.wisc.edu/file-avail-squid.shtml)
  * This URL must point to a [tar.gz](http://www.simplehelp.net/2008/12/15/how-to-create-and-extract-zip-tar-targz-and-tarbz2-files-in-linux/) file, which will be un-tarred behind the scenes by Squall's wrapper scripts
@@ -73,7 +73,7 @@ An Implementation points to a piece of code and gives it a handle that can be us
  * This should be the path to the executable relative to the level above the source code directory (see setup script example above)
  * If you are using MATLAB, an example of the executable would be the compiled MATLAB code. Note that this code must be compiled and present in your source directory prior to submitting it via Squall
  * For more information about compiling your code and designing your executable to cooperate with Squall and the execute node, see [Writing Analyses For Squall & Condor](#Writing-Analyses-For-Squall-&-Condor)
-5. Provide a name and description (optional) along with any tags (optional) you'd like
+5. Fill out the description field (optional) and select any tags (optional) from the tag list you'd like
 6. Submit the Implementation 
 
 ## Data <br />
