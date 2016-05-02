@@ -1,5 +1,5 @@
 <h1>Introduction</h1>
-This is an introductory tutorial to get you started with using Squall.  It assumes you have already set up Squall correctly and are able to load the web application. See the [Usage Instructions](https://github.com/ikinsella/squall/wiki/Usage_Instructions) page if you are having trouble with this.
+This is an introductory tutorial to get you started with using Squall.  It assumes you have already set up Squall correctly and are able to load the web application. See the [Usage Instructions](https://github.com/ikinsella/squall/wiki/Usage-Instructions) page if you are having trouble with this.
 
 <h3>Make your user account</h3>
 First login with your lab login information (should be provided to you by your PI).  Once logged in, navigate to the create user page and add your user information.  Make sure your launch directory points to where you will be submitting jobs from. 
@@ -32,7 +32,7 @@ Navigate to the experiments page and add a new experiment.  The collection and a
 
 ![](https://github.com/ikinsella/squall/blob/master/images/Experiments.png)
 
-Next click create new batch. The batch name will be the the file name of the zip file that is generated.  As a result, it is recommended to not include spaces in this name.  Select the data set, implementation, and experiment that you created previously for this experiment.  Also select the parameter file to be used.  This file is located somewhere on your local machine.  For this tutorial it is located in squall/Examples/Params/FibProd/FullSweep.yaml.  Since there are 11 values for A and 11 values for B, there will be 121 jobs for HTCondor to run.  Next, specify the disk space and memory to be used.  For this example keep it at the default values.  See the [Usage Instructions](https://github.com/ikinsella/squall/wiki/Usage_Instructions) for more information about when to modify these values. Next select flock and glide if you want to expand the number of machines which your jobs may be ran on (keep them selected here). Click submit
+Next click create new batch. The batch name will be the the file name of the zip file that is generated.  As a result, it is recommended to not include spaces in this name.  Select the data set, implementation, and experiment that you created previously for this experiment.  Also select the parameter file to be used.  This file is located somewhere on your local machine.  For this tutorial it is located in squall/Examples/Params/FibProd/FullSweep.yaml.  Since there are 11 values for A and 11 values for B, there will be 121 jobs for HTCondor to run.  Next, specify the disk space and memory to be used.  For this example keep it at the default values.  See the [Usage Instructions](https://github.com/ikinsella/squall/wiki/Usage-Instructions) for more information about when to modify these values. Next select flock and glide if you want to expand the number of machines which your jobs may be ran on (keep them selected here). Click submit
 
 ![](https://github.com/ikinsella/squall/blob/master/images/Batch.png)
 
@@ -55,4 +55,4 @@ Once condor has finished its analysis it will produce a results.json file.  This
 ![](https://github.com/ikinsella/squall/blob/master/images/uploadResults.png)
 
 <h3>Query your results</h3>
-You're results can now be queried just like any other mongoDB document.  We recommend a tool like Jupyter notebook.  Assuming you have the notebook installed (see [usage instructions](https://github.com/ikinsella/squall/wiki/Usage_Instructions) if you haven't done this yet), you can open an instance of the notebook by typing 'jupyter notebook' on the command line.  Then query the results by typing XXX.
+You're results can now be queried just like any other mongoDB document.  We recommend a tool like Jupyter notebook.  Assuming you have the notebook installed (see [usage instructions](https://github.com/ikinsella/squall/wiki/Usage-Instructions) if you haven't done this yet), you can open an instance of the notebook by typing 'jupyter notebook' on the command line.  Then query the results by typing XXX.
