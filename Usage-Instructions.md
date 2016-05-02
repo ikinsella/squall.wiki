@@ -5,7 +5,7 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 * [Using Squall to Create Condor Submission Files](using-squall-to-create-condor-submission-files)
  * [Algorithm](#algorithm-)
  * [Data](#data-)
- * [Experiments](#experiments-)
+ * [Experiments](#experiments)
  * [Tags](#tags)
 * [Submitting Results to Squall](#submitting-results-to-squall)
 * [Querying Results](#querying-results)
