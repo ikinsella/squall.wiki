@@ -12,7 +12,13 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 * [Specifying Parameters for a Batch](#specifying-parameters-for-a-batch)
 * [Writing Analyses For Squall & Condor](#writing-analyses-for-squall-and-condor)
 
-# Running Squall Locally*
+# Running Squall Locally
+
+**Prerequisites:**
+* [Unix](http://www.ee.surrey.ac.uk/Teaching/Unix/unixintro.html) based operating system
+* [Python](https://www.python.org/downloads/)
+* MongoDB (instructions to install can be found [here](https://docs.mongodb.org/manual/installation/))
+
 1. From the command line clone the repository 
 <br />`git clone https://github.com/ikinsella/squall.git`
 2. Change directory to flaskapp
@@ -21,11 +27,12 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 <br />`make env`
 4. Activate the virtual environment 
 <br />`source env/bin/activate`
-5. Create database and server
+5. Open a new terminal and run MongoDB server
+<br />`mongod`
+6. Create database and run the server
 <br />`python manage.py createdb` (first time only)
-<br />`python manage.py runserver` (This assumes you have a MongoDB server running. Execute `mongod` in a separate terminal to start a MongoDB server on localhost.)
-6. Open Chrome and navigate to localhost (http://127.0.0.1:5000/)
-<br /><br />* You must use a [Unix] (http://www.ee.surrey.ac.uk/Teaching/Unix/unixintro.html) based OS
+<br />`python manage.py runserver`
+7. Open Chrome and navigate to localhost (http://127.0.0.1:5000/)
 
 # Logging in and Creating a User
 1. Log in with the username 'admin' and the password 'password'
