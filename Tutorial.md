@@ -55,4 +55,4 @@ Once condor has finished its analysis it will produce a results.json file.  This
 ![](https://github.com/ikinsella/squall/blob/master/images/runningJobs.png)
 
 <h3>Query your results</h3>
-
+You're results can now be queried just like any other mongoDB document.  We recommend a tool like Jupyter notebook.  Assuming you have the notebook installed (see [usage instructions](https://github.com/ikinsella/squall/wiki/Usage_Instructions) if you haven't done this yet), you can open an instance of the notebook by typing 'jupyter notebook' on the command line.  Then query the results by typing XXX.
