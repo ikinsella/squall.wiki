@@ -52,7 +52,7 @@ Ssh into your HTCondor submit directory with the command ssh username@submit-5.c
 <h3>Submitting results file to Squall database</h3>
 Once condor has finished its analysis it will produce a results.json file.  This is what you want to give back to the squall database.  Do this by again doing a secure copy.  For example, if you are back on your local machine type: 'scp username@submit-5.chtc.wisc.edu path/to/results.json /home/user/Desktop/'.  Now navigate back to Squall and go to the experiments page.  Click 'upload results'.  Submit the results.json file.  
 
-![](https://github.com/ikinsella/squall/blob/master/images/runningJobs.png)
+![](https://github.com/ikinsella/squall/blob/master/images/uploadResults.png)
 
 <h3>Query your results</h3>
 You're results can now be queried just like any other mongoDB document.  We recommend a tool like Jupyter notebook.  Assuming you have the notebook installed (see [usage instructions](https://github.com/ikinsella/squall/wiki/Usage_Instructions) if you haven't done this yet), you can open an instance of the notebook by typing 'jupyter notebook' on the command line.  Then query the results by typing XXX.
