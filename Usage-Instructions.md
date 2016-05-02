@@ -9,6 +9,7 @@ This page provides instructions on how to use Squall to create HTCondor batches,
  * [Batch](#batch)
  * [Tags](#tags)
 * [Submitting Results to Squall](#submitting-results-to-squall)
+* [Querying Results](#querying-results)
 * [Specifying Parameters for a Batch](#specifying-parameters-for-a-batch)
 * [Writing Analyses For Squall & Condor](#writing-analyses-for-squall-and-condor)
 
@@ -141,6 +142,10 @@ Tags are used to add meta-data to other objects and link otherwise unrelated obj
 3. Upload the associated [JSON](https://en.wikipedia.org/wiki/JSON) results (`results.json`) returned from HTCondor
 4. Submit
  * These results are now in the database and can be queried
+
+#Querying Results
+//TODO: finish this section
+Results can be queried just like any other MongoDB document.  However, if you are unfamiliar with this we recommend using Jupyter Notebook.  To install this, type 'pip3 install jupyter'.  Then launch it with 'jupyter notebook'.  Now you can XXXXXXX. 
 
 #Specifying Parameters for a Batch
 The parameters which specify the schema of a sweep are uploaded when creating a batch. The uploaded parameters file must be specified in a valid [YAML](https://en.wikipedia.org/wiki/YAML) file (.yaml or .yml) following the format described below. Squall will parse the specified paramters into individual [JSON](https://en.wikipedia.org/wiki/JSON) files, specifically named `params.json`, which will be delivered to the top level directory on the execute node for each job. The executable for a Job should make use of these parameters by explicitly reading and parsing `params.json`. For example, in Python the executable should utilize the [json](https://docs.python.org/2/library/json.html) module to read the params into a dictionary. Similarly, for MATLAB the executable should use a tool like [JSONlab](http://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab--a-toolbox-to-encode-decode-json-files) to load the parameters into a struct.
