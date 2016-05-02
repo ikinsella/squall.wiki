@@ -92,8 +92,8 @@ A Data Set is an entity describing the data, contained in one or more files, on 
 3. Add a description for the Data Set (optional), and any associated tags (optional) you'd like
 4. Submit the Data Set
 
-### Experiments<br />
-## Experiment
+## Experiments<br />
+### Experiment
 An experiment is another organizational afforded to researchers in order to ease the analysis of all the results belonging to a specific project. For this reason, a Experiment is an umbrella term containing any number of Data Collections, Data Sets, Algorithms, and Implementations. For instance, an Experiment may consist of a cognitive neuroscientists trying out many analysis techniques (Algorithms) on a single set of scans (Data Collection), an applied mathematician evaluating the performance of different optimization routines (Implementations) for a single problem (Algorithm) under many different circumstances (Data Collections), or even a data scientist benchmarking the results of many different analyses (Algorithms) across a corpus of Data Collections.
 
 1. Give the Experiment a name
@@ -101,7 +101,7 @@ An experiment is another organizational afforded to researchers in order to ease
 3. Add a description (optional) to the Experiment and add any tags (optional) you'd like
 4. Submit the Experiment
 
-## Batch
+### Batch
 A Batch is a collection of jobs which make up a single parameter sweep. A Batch is created with a list of parameters with a list of parameters which are to be used with each algorithm for each data set.  To create a batch, click on 'create new batch' and do the following:
 1. Name the batch
 2. Provide associated Experiment, Implementation, and Data Set
