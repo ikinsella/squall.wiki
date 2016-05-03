@@ -128,9 +128,14 @@ A Batch is a collection of jobs which make up a single parameter sweep. A Batch 
 ### Download Launch Files 
 Use Squall to generate the Condor launch files, with the specified Batch information. 
 
-1. Select the batch whose launch files you want 
+1. Select 'Download Launch Files' from the Experiments page to open this form
+2. Select the batch whose launch files you want from the drop down menu
  * Make sure you are logged in as the user you plan on launching the batch on HTCondor as, this is because the files generated will use the HTCondor directory associated with the logged in user
-2. SSH to your HTCondor submit node, unpack the files, and launch the jobs
+3. Hit submit, this should cause a BatchName.zip file to start downloading
+4. SSH to your HTCondor submit node, unpack the files, and launch the jobs
+ * `ssh username@submit-#.chtc.wisc.edu` where # is the submit node you have permissions to
+ * `scp ~/Downloads/BatchName.zip username@submit-#.chtc.wisc.edu:/home/username/` this command will copy the launch files from your computer to the condor submit node
+ * `unzip BatchName.zip` will unpack the files
  * See HTC's instructions for submitting jobs via a [DAG](http://research.cs.wisc.edu/htcondor/manual/current/2_10DAGMan_Applications.html#SECTION003104000000000000000)
  * Squall will provide the DAG in the top level of the files called `sweep.dag`
 
@@ -142,7 +147,7 @@ Tags are used to add meta-data to other objects and link otherwise unrelated obj
 
 # Submitting Results to Squall
 
-1. Return to Squall and navigate to the Batch page
+1. Return to Squall, navigate to the Experiments page, and select 'Upload Results'
 2. Under 'Upload Results' select the batch which these results correspond to
 3. Upload the associated [JSON](https://en.wikipedia.org/wiki/JSON) results (`results.json`) returned from HTCondor
 4. Submit
