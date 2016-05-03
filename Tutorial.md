@@ -9,14 +9,29 @@ First login with your lab login information (should be provided to you by your P
 Logout of the lab account and into your user account you just created.  
 
 <h1>Fibonocci sequence tutorial</h1>
+<h4>Demo Files</h4>
+The files listed below will be used for this demo and can be found in your Squall installation at the paths listed below. 
+
+* MatFib.tar.gz (squall/Examples/Binaries/MatFib.tar.gz)
+* libXmu_libXt.el6.x86_64.tgz
+* FullSweep.yaml (squall/Examples/Params/FibProd/FullSweep.yaml)
+
 <h4>Algorithms Page</h4>
 Navigate to the **Algorithms** tab.  Click **Add New Algorithm**.  Add a name, description, and tags (optional). Click submit.
 
 ![](https://github.com/ikinsella/squall/blob/master/images/Algorithms.png)
 
-Now add a new implementation. Add a name and description as above.  Also add the above algorithm.  In the URL Forms field add the URL of the tar file which contains both the implementatin and setup script.  In this example the URL Field is **http://proxy.chtc.wisc.edu/SQUID/zjpetersen/MatFib.tar.gz** where MatFib.tar.gz contains both setup.sh (the setup script) and implementation (the matlab implementation of the fibonacci algorithm).  MORE INFO ON HOW TO CREATE THE MATLAB IMPLEMENTATION AND SETUP SCRIPT. 
+Now add a new implementation. Add a name and description as above.  Also add the above algorithm.  For the URL field, you are actually going to need three of them. So hit the '+' button above the field twice and two additional URL fields should appear.
 
-The setup scripts field is the location of the setup script after the tar file in untarred. For example, here it would be **bin/setup.sh**. Similarly, the executable would be **bin/executable**.  To make sure the top level directory is correct you can type 'tar -tvf MatFib.tar.gz' which will list the tarball contents. 
+![](https://github.com/ikinsella/squall/blob/master/images/Imp-URLS.png)
+
+`http://proxy.chtc.wisc.edu/SQUID/r2014b.tar.gz`
+`http://proxy.chtc.wisc.edu/SQUID/username/libXmu_libXt.el6.x86_64.tgz`
+`http://proxy.chtc.wisc.edu/SQUID/ikinsella/MatFib.tar.gz`
+
+In this example `r2014b.tar.gz` is the entire MATLAB runtime, which needs to be sent along with your HTCondor job because it is not guaranteed that the computer will have MATLAB so we need to include it in our package. `libXmu_libXt.el6.x86_64.tgz` is a series of libraries designed to make the jobs run more efficiently, this file is **not** technically necessary. Lastly `MatFib.tar.gz` is the code we would like to run. This tarball contains both the setup script for our MATLAB environment and our pre-compiled MATLAB binaries for our given implementation. 
+
+The setup scripts field is the location of the setup script after the tar file in untarred. For example, here it would be **MatFib/setup.sh**. Similarly, the executable would be **MatFib/FibWrapper**.  To make sure the top level directory is correct you can type 'tar -tvf MatFib.tar.gz' which will list the tarball contents. 
 
 ![](https://github.com/ikinsella/squall/blob/master/images/Implementation.png)
 
