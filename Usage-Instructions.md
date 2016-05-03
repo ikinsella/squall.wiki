@@ -56,6 +56,8 @@ In squall, an Algorithm is a label that relates a set of Implementations. This m
 1. Fill out the Algorithm a name, description (optional), and tags (optional) fields
 2. Submit your Algorithm
 
+![](https://github.com/ikinsella/squall/blob/master/images/Algorithm-page-usage.png)
+
 ### Implementation 
 An Implementation points to a piece of code and gives it a handle that can be used to reference it within squall. The piece of code being referenced will contain at least two components: a setup script which can be used to configure the environment on the machine that will execute the code (i.e., an "execute node"), and the executable itself. 
 
@@ -75,17 +77,21 @@ An Implementation points to a piece of code and gives it a handle that can be us
 5. Fill out the description field (optional) and select any tags (optional) from the tag list you'd like
 6. Submit the Implementation 
 
+![](https://github.com/ikinsella/squall/blob/master/images/Implementation-usage.png)
+
 ## Data <br />
 ### Data Collection
 A Data Collection is an organizational entity containing multiple data sets with a common tie. In the context of fMRI analysis, these could be a collection of scans from a single study, each from a different subject. These scans may be processed independently, but a link is necessary to track provenance. Another relevant example in the field of machine learning includes a collection of design matrices derived from a single data set using different pre-processing or feature extraction methods. Like the Algorithm entity, this is purely an organization entity used to link data with a common source.
 
-1. Provide a name, description (optional), and tags (optional) for the Data Collection
+1. Fill in the name, description (optional), and tags (optional) fields for the Data Collection
+   * This is similar to what was done for the Algorithm item above
 2. Submit data collection 
 
 ### Data Sets
 A Data Set is an entity describing the data, contained in one or more files, on which the analysis of a single job will be performed. These files must be transported to the submit node in order to perform computation and can be of any format that your code uses. <br />
 
-1. Provide a name for the Data Set and select the parent Data Collection to which it will be linked
+1. Fill in the name field for the Data Set and select the parent Data Collection to which it will be linked
+   * Similar to what was done for the Implementation item
 2. Provide URL(s) to the data files on the SQUID proxy 
  * See HTC's instructions for putting files on [SQUID](http://chtc.cs.wisc.edu/file-avail-squid.shtml)
  * URL(s) to data sets must be to the data file, **not** a tar, zip, or directory (one URL per data file)
@@ -96,10 +102,11 @@ A Data Set is an entity describing the data, contained in one or more files, on 
 ### Experiment
 An experiment is another organizational afforded to researchers in order to ease the analysis of all the results belonging to a specific project. For this reason, a Experiment is an umbrella term containing any number of Data Collections, Data Sets, Algorithms, and Implementations. For instance, an Experiment may consist of a cognitive neuroscientists trying out many analysis techniques (Algorithms) on a single set of scans (Data Collection), an applied mathematician evaluating the performance of different optimization routines (Implementations) for a single problem (Algorithm) under many different circumstances (Data Collections), or even a data scientist benchmarking the results of many different analyses (Algorithms) across a corpus of Data Collections.
 
-1. Give the Experiment a name
-2. Add associated Data Collections and Algorithms to the Experiment
-3. Add a description (optional) to the Experiment and add any tags (optional) you'd like
-4. Submit the Experiment
+1. Open the new experiment form by clicking 'Add New Experiment'
+2. Fill out the name field for the experiment
+3. Add associated Data Collections and Algorithms to the Experiment
+4. Add a description (optional) to the Experiment and add any tags (optional) you'd like
+5. Submit the Experiment
 
 ### Batch
 A Batch is a collection of jobs which make up a single parameter sweep. A Batch is created with a list of parameters with a list of parameters which are to be used with each algorithm for each data set.  To create a batch, click on 'create new batch' and do the following:
@@ -130,7 +137,7 @@ Use Squall to generate the Condor launch files, with the specified Batch informa
 ## Tags
 Tags are used to add meta-data to other objects and link otherwise unrelated objects together. The intent is for the use Tags to serve as a means to provide an additional, easily query-able field to results in the database.
 
-1. Provide the name of the Tag
+1. Fill out the name field, this will be the name of the Tag
 2. Submit the Tag
 
 # Submitting Results to Squall
