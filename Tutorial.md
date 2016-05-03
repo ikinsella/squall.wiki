@@ -59,10 +59,20 @@ Click **Download Launch Files**.  Click submit and a .zip file should be generat
 
 
 <h3>Copying files to the SQUID proxy and submit node</h3>
-Now you must upload all the files you need to HTCondor.  The files are stored in the Examples folder.  They must be copied to the SQUID proxy server before the dag file is ran.  Usually, you must first tar the files.  For example, if your shell script and executable live in the bin/ folder, then tar them by using the command 'tar -cvzf MatFib.tar.gz'. However, we have done this for you.  All you must now do is copy the MatFib.tar.gz, dummy.json, and FibonacciBatch.zip files to HTCondor.  To do this, on your local machine type 'scp squall/Examples/Binaries/MatFib.tar.gz squall/Examples/data/dummy.json username@submit-5.chtc.wisc.edu:/squid/username/'. This will copy the necessary files to the squid proxy server.  Type 'scp Downloads/FibonacciBatch.zip username@submit-5.chtc.wisc.edu:/home/username/' to copy the .zip file to your submit node.  **You must be on campus wifi for this to work**.  If you aren't you may first ssh into a Wisc computer and then scp to HTCondor. 
+Now you must upload all the files you need to HTCondor.  The files are stored in the Examples folder.  They must be copied to the SQUID proxy server before the dag file is ran.  Usually, you must first tar the files.  For example, if your shell script and executable live in the bin/ folder, then tar them by using the command `tar -cvzf MatFib.tar.gz`. However, we have done this for you.  
+
+All you must now do is copy the MatFib.tar.gz, dummy.json, libXmu_libXt.el6.x86_64.tgz, and FibonacciBatch.zip files to HTCondor.  To do this, on your local machine type:
+
+ `scp squall/Examples/Binaries/MatFib.tar.gz squall/Examples/data/dummy.json PATH/libXmu_libXt.el6.x86_64.tgz username@submit-5.chtc.wisc.edu:/squid/username/`
+
+This will copy the necessary files to the squid proxy server.
+
+`scp Downloads/FibonacciBatch.zip username@submit-5.chtc.wisc.edu:/home/username/`
+
+This will copy the .zip file to your submit node.  **You must be on campus wifi for this to work**.  If you aren't you may first ssh into a Wisc computer and then scp to HTCondor. 
 
 <h3>Submitting jobs to HTCondor</h3>
-Ssh into your HTCondor submit directory with the command 'ssh username@submit-5.chtc.wisc.edu' and enter your password when prompted. You should see your zip file in this directory.  If you don't go back to the previous section and make sure you copied your file correctly.  Now unzip your file with the command 'unzip filename.zip'. Then type 'cd filename'. You will see a folder for each job and also a few files including 'sweep.dag'.  This is the file that you run.  Do this by typing 'condor_submit_dag sweep.dag'.  It will start running your jobs.  You can check progress with 'condor_q username'.
+Ssh into your HTCondor submit directory with the command `ssh username@submit-5.chtc.wisc.edu` and enter your password when prompted. You should see your zip file in this directory.  If you don't go back to the previous section and make sure you copied your file correctly.  Now unzip your file with the command `unzip filename.zip`. Then type `cd filename`. You will see a folder for each job and also a few files including 'sweep.dag'.  This is the file that you run.  Do this by typing `condor_submit_dag sweep.dag`.  It will start running your jobs.  You can check progress with `condor_q username`.
 
 ![](https://github.com/ikinsella/squall/blob/master/images/runningJobs.png)
 
