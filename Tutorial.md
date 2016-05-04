@@ -69,7 +69,7 @@ This will copy the necessary files to the squid proxy server.
 
 `scp Downloads/FibonacciBatch.zip username@submit-5.chtc.wisc.edu:/home/username/`
 
-This will copy the .zip file to your submit node.  **You must be on campus wifi for this to work**.  If you aren't you may first ssh into a Wisc computer and then scp to HTCondor. 
+This will copy the .zip file to your submit node.  **Since the CHTC restrict access to their [Submit Nodes](), you must be on campus wifi for this to work**.  If you aren't you may first ssh into a Wisc computer and then scp to HTCondor. 
 
 <h3>Submitting jobs to HTCondor</h3>
 Ssh into your HTCondor submit directory with the command `ssh username@submit-5.chtc.wisc.edu` and enter your password when prompted. You should see your zip file in this directory.  If you don't go back to the previous section and make sure you copied your file correctly.  Now unzip your file with the command `unzip filename.zip`. Then type `cd filename`. You will see a folder for each job and also a few files including 'sweep.dag'.  This is the file that you run.  Do this by typing `condor_submit_dag sweep.dag`.  It will start running your jobs.  You can check progress with `condor_q username`.
