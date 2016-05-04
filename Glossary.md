@@ -10,17 +10,23 @@ A Batch is group of jobs submitted to [HTCondor](https://research.cs.wisc.edu/ht
 
 #### DAG - A directed acyclic graph (DAG) is used used to represent the progression of Jobs within a [Workflow](#workflow). A DAG file refers to a structured file used to submit a Batch of Jobs to HTCondor's Directed Acyclic Graph Manager (DAGMan) meta-scheduler. More information about DAGman and DAGs can be found in HTCondor's official [documentation](http://research.cs.wisc.edu/htcondor/manual/v7.8/2_10DAGMan_Applications.html).
 
-#### Data Collections - contains multiple data sets <br />
+#### Data Collections
+- contains multiple data sets <br />
 
-#### Data Set - pre-processed patient data to be analyzed <br />
+#### Data Set
+- pre-processed patient data to be analyzed <br />
 
-#### Data Wrangling - mapping data from raw form into another format <br />
+#### Data Wrangling
+- mapping data from raw form into another format <br />
 
-#### Flask - Python web application framework <sup>1</sup> <br />
+#### Flask
+- Python web application framework <sup>1</sup> <br />
 
-#### HTCondor - workload management system for computationally intensive jobs, includes job queueing mechanism, scheduling policy, priority scheme, resource monitoring, and resource management <sup>2</sup>  <br />
+#### HTCondor
+- workload management system for computationally intensive jobs, includes job queueing mechanism, scheduling policy, priority scheme, resource monitoring, and resource management <sup>2</sup>  <br />
 
-#### Implementation - the code necessary to run the specified algorithm <br />
+#### Implementation
+ - the code necessary to run the specified algorithm <br />
 
 #### Job
 A single independent operation on HTCondor <br />
@@ -35,7 +41,7 @@ A single independent operation on HTCondor <br />
 
 
 #### SQLite
-self-contained, serverless, zero-configuration, transactional SQL database engine <sup>5</sup> <br />
+A self-contained, serverless, zero-configuration, transactional SQL database engine <sup>5</sup> used to manage data for the web application. [Official Website](https://www.sqlite.org/) <br />
 
 
 #### Submit File
