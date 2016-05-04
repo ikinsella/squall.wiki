@@ -4,9 +4,6 @@ Yes, you can use it for any computation that utilizes a similar workflow.
 ### Can I use Squall to facilitate workflow deployment for my research?
 TODO: explain applicable workflows
 
-### What is a parameter sweep?
-TODO add picture and explain the process of a param sweep. 
-
 ### How can I contribute?
 See [here](https://github.com/ikinsella/squall/wiki/Development-Documentation#how-to-contribute).
 
