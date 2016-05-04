@@ -6,7 +6,7 @@ TODO: explain applicable workflows<br>
 Yes... talk about ease of use compared to current solution...</br>
 
 ### How can I contribute?
-See [here](https://github.com/ikinsella/squall/wiki/Development-Documentation#how-to-contribute).
+See our [Developer Documentation](https://github.com/ikinsella/squall/wiki/Development-Documentation#how-to-contribute).
 
 ### Where do I go for support?
 You can ask your questions here on the Github repository and one of us, or maybe even someone else using the web application, will try to respond.
