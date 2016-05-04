@@ -3,9 +3,10 @@ A glossary of terms useful for understanding Squall, its framework, and its depe
 ### Terms
 
 #### Algorithm
-The analysis you want to run <br />
+An organizational entity representing a particular analysis. While there may be  <br />
 
-**Batch** - a group of [Jobs](#job) <br />
+#### Batch
+A Batch is group of jobs submitted to [HTCondor](https://research.cs.wisc.edu/htcondor/) of [Jobs](#job) <br />
 
 **DAG** - A directed acyclic graph (DAG) is used used to represent the progression of Jobs within a Workflow. A DAG file refers to a structured file used to submit a Batch of Jobs to HTCondor's Directed Acyclic Graph Manager (DAGMan) meta-scheduler. More information about DAGman and DAGs can be found in HTCondor's official [documentation](http://research.cs.wisc.edu/htcondor/manual/v7.8/2_10DAGMan_Applications.html).
 
