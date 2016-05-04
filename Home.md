@@ -5,6 +5,7 @@ Welcome to the Squall wiki!
 Topics:
 * [Motivation](#motivation)
 * [What is Squall?](#what-is-squall)
+* [Use Case](#use-case)
 * [Usage Instructions](https://github.com/ikinsella/squall/wiki/Usage-Instructions)
 * [Developer Documentation](https://github.com/ikinsella/squall/wiki/Development-Documentation)
 * [Future Development](https://github.com/ikinsella/squall/wiki/Future-Development)
