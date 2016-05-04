@@ -54,7 +54,7 @@ A self-contained, serverless, zero-configuration, transactional SQL database eng
  - describes the jobs to run, input files, output files and specific requirements (like memory) for jobs <sup>3</sup> <br />
 
 #### Submit Node
-Link...
+A server connected to an HTCondor(#htcondor) resource pool which is used to deploy batches computation. For details about gaining access to a [CHTC](#chtc) submit node or obtaining you own, please refer to the [CHTC's instructions](http://chtc.cs.wisc.edu/get-submit-node.shtml).
 
 #### Workflow
 A progression of jobs...
