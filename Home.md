@@ -37,7 +37,7 @@ While Squall was inspired by challenges faced in fMRI analysis, there is nothing
 
 ![](https://github.com/ikinsella/squall/blob/master/images/WorkflowDiagram.png)
 
-For more information on the [HTCondor](https://research.cs.wisc.edu/htcondor/) job scheduler and obtaining access to [High Throughput Computing](https://en.wikipedia.org/wiki/High-throughput_computing) resources that can support the above workflow, please see the [Center for High Throughput Computing](http://chtc.cs.wisc.edu/) (CHTC) and [Open Science Grid](http://www.opensciencegrid.org/) (OSG) websites.
+**For more information on the [HTCondor](https://research.cs.wisc.edu/htcondor/) job scheduler and obtaining access to [High Throughput Computing](https://en.wikipedia.org/wiki/High-throughput_computing) resources that can support the above workflow, please see the [Center for High Throughput Computing](http://chtc.cs.wisc.edu/) (CHTC) and [Open Science Grid](http://www.opensciencegrid.org/) (OSG) websites.**
 
 # A Typical Workflow
 
