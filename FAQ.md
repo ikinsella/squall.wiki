@@ -2,7 +2,7 @@
 Yes, you can use it for any computation that utilizes a similar workflow.
 
 ### Can I use Squall to facilitate workflow deployment for my research?
-TODO: explain applicable workflows\n
+TODO: explain applicable workflows<br>
 Yes... talk about ease of use compared to current solution...
 
 ### How can I contribute?
