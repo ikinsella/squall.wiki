@@ -1,4 +1,4 @@
-A glossary of terms useful for understanding Squall, its framework, and its dependencies. 
+A glossary of terms useful for understanding [Squall](#what-is-squall) and [HTCondor](#htcondor). 
 
 ### Terms
 
@@ -33,7 +33,7 @@ Python web application framework <sup>1</sup> <br />
 [Link](https://research.cs.wisc.edu/htcondor/description.html) A High Throughput Computing software system used by the  for computationally intensive jobs, includes job queueing mechanism, scheduling policy, priority scheme, resource monitoring, and resource management <sup>2</sup>  <br />
 
 #### Implementation
- - the code necessary to run the specified algorithm <br />
+... the code necessary to run the specified [Algorithm](#algorithm) <br />
 
 #### Interactive Job
 An interactive session which transports the user to a build machine in the [CHTC's](#chtc) resource pool. These sessions are useful for [compiling and testing code](http://chtc.cs.wisc.edu/inter-submit.shtml) prior to submission as part of a batch.
