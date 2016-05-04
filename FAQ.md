@@ -1,9 +1,5 @@
 ### Can I use this application for more than just fMRI data analysis?
-Yes, you can use it for any computation that utilizes a similar workflow.
-
-### Can I use Squall to facilitate workflow deployment for my research?
-TODO: explain applicable workflows<br>
-Yes... talk about ease of use compared to current solution...</br>
+Yes, this application can be used to any computational workload that can be broken down into the [Standard Workflow](https://github.com/ikinsella/squall/wiki#use-case) described in the Use Case section.
 
 ### How can I contribute?
 See our [Developer Documentation](https://github.com/ikinsella/squall/wiki/Development-Documentation#how-to-contribute).
@@ -14,8 +10,8 @@ You can ask your questions here on the Github repository and one of us, or maybe
 ### What do I do if I forget my password?
 We currently do not have a method to recover or change forgotten passwords.
 
-### What if my environment is not working?
-One method for working around a broken environment is creating a new environment and trying to reactivate it.
+### I am having trouble with my virtual environment, where can I go for help?
+The [Virtual Env](https://virtualenv.pypa.io/en/latest/) project is well documented and provide information about how to properly use the tool. Additionally, the projects use is widespread and most problems can be solved by searching on [stack overflow](http://stackoverflow.com/).
 
 ### How do I learn more about HTCondor?
 The Center of High Throughput Computing (CHTC) has extensive information on HTCondor that you can take a look at [here](https://research.cs.wisc.edu/htcondor/). 
