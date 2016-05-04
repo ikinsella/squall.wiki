@@ -46,7 +46,7 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 
 # Using Squall to Create Condor Submission Files<br />
 ## Overview and philosophy of squall
-Squall unravels the tangle of code and data that goes into developing and assessing potentially novel and ground-breaking algorithms on real-world problems by imposing a structure of abstractions on the front end that map into a database on the back-end. The major organizational elements of this structure are Algorithms, Datasets, and Experiments. In turn, Algorithms may have various Implementations, and Experiments may contain many individual [Jobs]() which are dispatched in [Batches](). Let's break down each of these elements in turn.
+Squall unravels the tangle of code and data that goes into developing and assessing potentially novel and ground-breaking algorithms on real-world problems by imposing a structure of abstractions on the front end that map into a database on the back-end. The major organizational elements of this structure are Algorithms, Datasets, and Experiments. In turn, Algorithms may have various Implementations, and Experiments may contain many individual [Jobs](https://github.com/ikinsella/squall/wiki/Glossary#job) which are dispatched in [Batches](https://github.com/ikinsella/squall/wiki/Glossary#batch). Let's break down each of these elements in turn.
 
 Note: All names given to objects using Squall must be unique otherwise they will not be accepted
 
