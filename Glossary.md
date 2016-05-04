@@ -24,6 +24,8 @@ A glossary of terms useful for understanding Squall, its framework, and its depe
 
 **MongoDB** - open-source, noSQL, document database <sup>4</sup><br />
 
+**Parameters** - Variable input to an implementation that effects the way it is performed. Often times, a Batch consists of an array of jobs which search over all possible permutations of parameters. Parameters are shipped to the execute nodes in a file names `params.json` which your code must look for and load upon running.
+
 **SQLite** - self-contained, serverless, zero-configuration, transactional SQL database engine <sup>5</sup> <br />
 
 
