@@ -39,7 +39,7 @@ Python web application framework <sup>1</sup> <br />
 An interactive session which transports the user to a build machine in the [CHTC's](#chtc) resource pool. These sessions are useful for [compiling and testing code](http://chtc.cs.wisc.edu/inter-submit.shtml) prior to submission as part of a batch.
 
 #### Job
-A single unit of computation deployed within an [HTCondor](#htcondor) resource pool. Using [Squall](), Jobs are deployed as parts of a larger [Workflow](#workflow) known as a Batch(#batch). For an introduction to running simple jobs on HTCondor, we recommend following this [tutorial](http://chtc.cs.wisc.edu/helloworld.shtml). <br />
+A single unit of computation deployed within an [HTCondor](#htcondor) resource pool. Using [Squall](), Jobs are deployed as parts of a larger [Workflow](#workflow) known as a [Batch](#batch). For an introduction to running simple jobs on HTCondor, we recommend following this [tutorial](http://chtc.cs.wisc.edu/helloworld.shtml). <br />
 
 #### MongoDB
  - open-source, noSQL, document database <sup>4</sup><br />
