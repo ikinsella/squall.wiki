@@ -45,16 +45,14 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 4. Logout of admin, and log in as the newly created user
 
 # Using Squall to Create Condor Submission Files<br />
-## Overview and philosophy of squall
+## Overview and philosophy of Squall
 Squall unravels the tangle of code and data that goes into developing and assessing potentially novel and ground-breaking algorithms on real-world problems by imposing a structure of abstractions on the front end that map into a database on the back-end. The major organizational elements of this structure are Algorithms, Datasets, and Experiments. In turn, Algorithms may have various Implementations, and Experiments may contain many individual [Jobs](https://github.com/ikinsella/squall/wiki/Glossary#job) which are dispatched in [Batches](https://github.com/ikinsella/squall/wiki/Glossary#batch). Let's break down each of these elements in turn.
-
-Note: All names given to objects using Squall must be unique otherwise they will not be accepted
 
 ## Code (Pre-Processing, Analysis, ect.) <br />
 ### Algorithm
-In squall, an Algorithm is a label that relates a set of Implementations. This means that an Algorithm does not point to a particular piece of code, but rather defines a bin that certain pieces of code can be placed in to. An obvious use-case of this abstraction would be an experiment intending to evaluate several implementations of several algorithms against a series of benchmark datasets. Results could be queried by Algorithm to receive information about all implementations at once. It's important to keep in mind, though, that an Algorithm is simply a label that relates a set of Implementations, and an Implementation can be any piece of executable code. It is completely up to the user how Implementations will be organized into Algorithms.
+In squall, an [Algorithm](https://github.com/ikinsella/squall/wiki/Glossary#algorithm) is an organization entity used to group together sets of [Implementations](https://github.com/ikinsella/squall/wiki/Glossary#implementation). This means that an Algorithm does not point to a particular piece of code, but rather defines a bin that certain pieces of code can be placed into. One use-case of this abstraction would be an experiment intended to evaluate several implementations of a single algorithms against a series of benchmark datasets. Results could be queried by an Algorithm to receive information about all implementations at once. It's important to keep in mind, though, that an Algorithm is simply a label that relates a set of Implementations, and an Implementation can be any piece of executable code. It is completely up to the user how Implementations will be organized into Algorithms.
 
-1. Fill out the Algorithm a name, description (optional), and tags (optional) fields
+1. Fill out the [Algorithm] a name, description (optional), and tags (optional) fields
 2. Submit your Algorithm
 
 ![](https://github.com/ikinsella/squall/blob/master/images/Algorithm-page-usage.png)
