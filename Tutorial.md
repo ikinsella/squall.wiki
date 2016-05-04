@@ -77,7 +77,7 @@ Ssh into your HTCondor submit directory with the command `ssh username@submit-5.
 ![](https://github.com/ikinsella/squall/blob/master/images/runningJobs.png)
 
 <h3>Submitting results file to Squall database</h3>
-Once condor has finished its analysis it will produce a results.json file.  This is what you want to give back to the squall database.  Do this by again doing a secure copy.  For example, if you are back on your local machine type: 'scp username@submit-5.chtc.wisc.edu path/to/results.json /home/user/Desktop/'.  Now navigate back to Squall and go to the experiments page.  Click 'upload results'.  Submit the results.json file.  
+Once condor has finished its analysis it will produce a 'results.json' file in the 'results' folder.  This is what you want to give back to the squall database.  Do this by again doing a secure copy.  For example, if you are back on your local machine type: 'scp username@submit-5.chtc.wisc.edu path/to/results.json /home/user/Desktop/'.  Now navigate back to Squall and go to the experiments page.  Click 'upload results'.  Submit the results.json file.  
 
 ![](https://github.com/ikinsella/squall/blob/master/images/uploadResults.png)
 
