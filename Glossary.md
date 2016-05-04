@@ -45,13 +45,13 @@ A single unit of computation deployed within an [HTCondor](#htcondor) resource p
  - open-source, noSQL, document database <sup>4</sup><br />
 
 #### Parameters
- - Variable input to an implementation that effects the way it is performed. Often times, a Batch consists of an array of jobs which search over all possible permutations of parameters. Parameters are shipped to the execute nodes in a file names `params.json` which your code must look for and load upon running.
+Variable inputs to an [Implementation](#implementation) which define the way that effects the way it is performed. Often times, a Batch consists of an array of jobs which search over all possible permutations of parameters. Parameters are shipped to the execute nodes in a file names `params.json` which your code must look for and load upon running.
 
 #### Pre & Post Scripts
-
+Scripts executed on the [Submit Node](#submit-node) as part of a [DAG](#dag). [Squall](#what-is-squall) uses these scripts to rearrange and conglomerate the results files returned by the individual [Jobs](#job) of a [Batch](#batch).
 
 #### SQLite
-A self-contained, serverless, zero-configuration, transactional SQL database engine <sup>5</sup> used to manage data for the web application. [Official Website](https://www.sqlite.org/) <br />
+A self-contained, serverless, zero-configuration, transactional SQL database engine <sup>5</sup> used to manage data for the web application<sup>5</sup>. [Official Website](https://www.sqlite.org/) <br />
 
 
 #### Submit File
