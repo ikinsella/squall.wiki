@@ -3,6 +3,7 @@ Yes, you can use it for any computation that utilizes a similar workflow.
 
 ### Can I use Squall to facilitate workflow deployment for my research?
 TODO: explain applicable workflows
+Yes... talk about ease of use compared to current solution...
 
 ### How can I contribute?
 See [here](https://github.com/ikinsella/squall/wiki/Development-Documentation#how-to-contribute).
