@@ -15,10 +15,10 @@ The [Center For High Throughput Computing](http://chtc.cs.wisc.edu/) are UW-Madi
 A directed acyclic graph (DAG) is used used to represent the progression of Jobs within a [Workflow](#workflow). A DAG file refers to a structured file used to submit a Batch of Jobs to HTCondor's Directed Acyclic Graph Manager (DAGMan) meta-scheduler. More information about DAGman and DAGs can be found in HTCondor's official [documentation](http://research.cs.wisc.edu/htcondor/manual/v7.8/2_10DAGMan_Applications.html).
 
 #### Data Collections
-An organizational entity...contains multiple [Data Sets](#data-set) <br />
+An organizational entity that groups together multiple [Data Sets](#data-set) from a common source (ie. multiple subjects worth of data from the same study or the results of different pre-processing pipelines on a single subject's data). <br />
 
 #### Data Set
-A data set consists of a file or set of files that contain the data which must be transported to the [Execute Nodes](#execute-node) on HTCondor(#htcondor) <br />
+A data set consists of a file or set of files that contain the data which must be transported to the [Execute Nodes](#execute-node) on HTCondor(#htcondor) for analysis.<br />
 
 #### Execute Node
 A machine in an [HTCondor](#htcondor) resource pool where computation is actually performed. Interaction with the execute node is handled entirely by the job scheduler and note the user (with the exception of [interactive jobs](#interactive-job)).
