@@ -6,7 +6,6 @@ Topics:
 * [Motivation](#motivation)
 * [What is Squall?](#what-is-squall)
 * [Usage Instructions](https://github.com/ikinsella/squall/wiki/Usage-Instructions)
-* [Features](https://github.com/ikinsella/squall/wiki/Features)
 * [Developer Documentation](https://github.com/ikinsella/squall/wiki/Development-Documentation)
 * [Future Development](https://github.com/ikinsella/squall/wiki/Future-Development)
 * [Glossary](https://github.com/ikinsella/squall/wiki/Glossary)
