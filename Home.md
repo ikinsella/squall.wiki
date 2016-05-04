@@ -18,9 +18,11 @@ Functional Magnetic Resonance Imaging (fMRI) provides a means to record neural a
 
 Our clients, seek to address these problems by carrying out large scale studies, but the amount of computational power needed to do so makes single-workstation and single-cluster workflows infeasible. To overcome these limitations, the UW-Madison Center for High-Throughput Computing (CHTC) has provided access to large pools of distributed computing resources, but the process of maintaining workflows on these resources is often cumbersome and restrictively time consuming. As a result, the bottleneck in the research pipeline had shifted from the availability of computing resources to the user’s ability to conduct computational workflows.
 
+# What is Squall? 
+
 In response to the aforementioned obstacles, we have designed an application, Squall, to facilitate the use of distributed computing resources for fMRI analysis. The system consists of a ‘front-end’ web application to gather user input, ‘back-end’ web server to automate the process of deploying workflows, and a database to organize and facilitate examination of the results returned by completed analyses. As a whole, Squall alleviates the previously mentioned bottlenecks by providing a means to manage more scalable workflows on distributed computing resources.
 
-# What is Squall? 
+# Use Case
 
 Squall is a web application created to facilitate use of the [HTCondor](https://github.com/ikinsella/squall/wiki/Glossary#htcondor) job scheduler for [workflows](https://github.com/ikinsella/squall/wiki/Glossary#workflow) consisting of [parameter](https://github.com/ikinsella/squall/wiki/Glossary#parameter) sweeps by easing the deployment of large batches of jobs and aggregating the output of these jobs in a database for analysis. The development of Squall was inspired by challenges faced by multi-variate pattern analysis research at the University of Wisconsin-Madison, but it can be applied by researchers in any domain employing similarly structured computational workflows (Biomedical Informatics, Optimization, ect.). 
 
