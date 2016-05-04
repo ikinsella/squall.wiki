@@ -8,8 +8,9 @@ An organizational entity used to provide a ... a particular analysis. While ther
 #### Batch
 A Batch is group of jobs submitted to [HTCondor](#htcondor) of [Jobs](#job) <br />
 
-### CHTC
+#### CHTC
 The [Center For High Throughput Computing](http://chtc.cs.wisc.edu/) are UW-Madison's research computing facilitators. The organization provides a variety of large-scale computing resources and services for UW-affiliated researchers and their collaborators, including classically-defined high-throughput computing (HTC) and high-performance computing (HPC) resources<sup>6</sup>.
+
 #### DAG
 A directed acyclic graph (DAG) is used used to represent the progression of Jobs within a [Workflow](#workflow). A DAG file refers to a structured file used to submit a Batch of Jobs to HTCondor's Directed Acyclic Graph Manager (DAGMan) meta-scheduler. More information about DAGman and DAGs can be found in HTCondor's official [documentation](http://research.cs.wisc.edu/htcondor/manual/v7.8/2_10DAGMan_Applications.html).
 
@@ -46,7 +47,7 @@ A single independent operation on [HTCondor](#htcondor) <br />
 #### Parameters
  - Variable input to an implementation that effects the way it is performed. Often times, a Batch consists of an array of jobs which search over all possible permutations of parameters. Parameters are shipped to the execute nodes in a file names `params.json` which your code must look for and load upon running.
 
-### Pre & Post Scripts
+#### Pre & Post Scripts
 
 
 #### SQLite
