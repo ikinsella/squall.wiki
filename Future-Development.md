@@ -13,4 +13,4 @@ When a field is created, the user is not currently able to modify or delete it. 
 
 
 ###Error handling
-When the user runs into a problem, such as an error in the system, there is no way for the user to handle it. Therefore, a report of all encountered errors could be retrieved in a database or other system to further analysis and improve user experience through bug fixes. This would more effectively streamline testing and provide a unique insight on the most common modes of failure of the design. 
+When the user runs into a problem, such as an error in the system, there is no way for the user to handle it. Therefore, a report of all encountered errors could be retrieved in a database or other system to further analyze and improve user experience through bug fixes. This would more effectively streamline testing and provide a unique insight on the most common modes of failure of the design. 
