@@ -29,17 +29,24 @@ The web application consists of a number of forms used to collect the informatio
 
 The following image depicts a typical [workflow](https://github.com/ikinsella/squall/wiki/Glossary#workflow) using Squall to deploy computation and collect results.
 
+![](https://github.com/ikinsella/squall/blob/master/images/ColorWorkflow.png)
+
  1.  The user submits information to the Squall web application containing the information needed to deploy a [Batch](https://github.com/ikinsella/squall/wiki/Glossary#batch) on [HTCondor](https://github.com/ikinsella/squall/wiki/Glossary#htcondor). This information is stored in the web application's [database](https://github.com/ikinsella/squall/wiki/Glossary#sqlite) where it can be accessed in step 2.
+
 2. Squall generates a .zip file containing a directory structure containing all of the [DAGs](https://github.com/ikinsella/squall/wiki/Glossary#dag), [Submit Files](https://github.com/ikinsella/squall/wiki/Glossary#submit-file), [Wrapper Scripts](https://github.com/ikinsella/squall/wiki/Glossary#wrapper-scripts), and [Pre/Post Scripts](https://github.com/ikinsella/squall/wiki/Glossary#pre-&-post-scripts) needed to deploy a [Batch](https://github.com/ikinsella/squall/wiki/Glossary#batch) on [HTCondor](https://github.com/ikinsella/squall/wiki/Glossary#htcondor).
+
 3. The user downloads and transports this .zip file to the [Submit Node](https://github.com/ikinsella/squall/wiki/Glossary#submit-node) using a [File Transfer Protocol (FTP)](https://en.wikipedia.org/wiki/File_Transfer_Protocol) ([SCP](https://en.wikipedia.org/wiki/Secure_copy), [FileZilla](https://filezilla-project.org/), ect.). 
+
 4. On the [Submit Node](https://github.com/ikinsella/squall/wiki/Glossary#submit-node), the user unzips the directory structure and [submits](http://research.cs.wisc.edu/htcondor/manual/current/condor_submit_dag.html) the top level [DAG](https://github.com/ikinsella/squall/wiki/Glossary#dag) (sweep.dag).
+
 5. The [HTCondor](https://github.com/ikinsella/squall/wiki/Glossary#htcondor) job scheduler, instructed by the information contained in the file structure, deploy [Jobs](https://github.com/ikinsella/squall/wiki/Glossary#job) across available [Execute Nodes](https://github.com/ikinsella/squall/wiki/Glossary#execute-node) in the [CHTC's](https://github.com/ikinsella/squall/wiki/Glossary#chtc) resource pools.
+
 6. When the [Jobs](https://github.com/ikinsella/squall/wiki/Glossary#job) are completed, they each return individual results files. Upon completion of the entire [Batch](https://github.com/ikinsella/squall/wiki/Glossary#batch), these results files are aggregated into a single [JSON](https://en.wikipedia.org/wiki/JSON) structure by the [Post Script](https://github.com/ikinsella/squall/wiki/Glossary#pre-&-post-scripts). 
+
 7. Finally, the user returns to the [Submit Node](https://github.com/ikinsella/squall/wiki/Glossary#submit-node) to collect this file (Batch
 Name.json) and submit it to the web application where it is stored in a [Database](https://github.com/ikinsella/squall/wiki/Glossary#mongodb) for later analysis.
-**For a more detailed explanation of this process, please see our [usage instructions](https://github.com/ikinsella/squall/wiki/Usage-Instructions) page.** 
 
-![](https://github.com/ikinsella/squall/blob/master/images/ColorWorkflow.png)
+**For a more detailed explanation of this process, please see our [usage instructions](https://github.com/ikinsella/squall/wiki/Usage-Instructions) page.** 
 
 # Use Case
 
