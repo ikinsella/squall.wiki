@@ -5,8 +5,8 @@ Welcome to the Squall wiki!
 Topics:
 * [Motivation](#motivation)
 * [What is Squall?](#what-is-squall)
-* [A Typical Workflow](#a-typical-workflow)
 * [Use Case](#use-case)
+* [A Typical Workflow](#a-typical-workflow)
 * [Usage Instructions](https://github.com/ikinsella/squall/wiki/Usage-Instructions)
 * [Developer Documentation](https://github.com/ikinsella/squall/wiki/Development-Documentation)
 * [Future Development](https://github.com/ikinsella/squall/wiki/Future-Development)
@@ -24,6 +24,12 @@ Our clients, seek to address these problems by carrying out large scale studies,
 In response to the aforementioned obstacles, we have designed an application, Squall, to facilitate the use of distributed computing resources for fMRI analysis. The system consists of a ‘front-end’ web application to gather user input, ‘back-end’ web server to automate the process of deploying workflows, and a database to organize and facilitate examination of the results returned by completed analyses. As a whole, Squall alleviates the previously mentioned bottlenecks by providing a means to manage more scalable workflows on distributed computing resources.
 
 The web application consists of a number of forms used to collect the information needed to run computation on [HTCondor](https://github.com/ikinsella/squall/wiki/Glossary#htcondor) [execute nodes](https://github.com/ikinsella/squall/wiki/Glossary#execute-nodes) such as URLs to [code](https://github.com/ikinsella/squall/wiki/Glossary#implementation) and [data](https://github.com/ikinsella/squall/wiki/Glossary#data-set), executables, and system requirements (memory, disk, space, ect.). Additionally, the application collects metadata used to organize the results returned by these computations. Squall uses this information to generate a file structures consisting of [DAGs](https://github.com/ikinsella/squall/wiki/Glossary#dag), [Submit Files](https://github.com/ikinsella/squall/wiki/Glossary#submit-file), [Wrapper Scripts](https://github.com/ikinsella/squall/wiki/Glossary#wrapper-script), and [Pre/Post Scripts](https://github.com/ikinsella/squall/wiki/Glossary#pre-&-post-scripts) that are used to deploy [Parameter Sweeps](https://github.com/ikinsella/squall/wiki/Glossary#workflow) using [HTCondor]((https://github.com/ikinsella/squall/wiki/Glossary#htcondor). The results from completed [Parameter Sweeps](https://github.com/ikinsella/squall/wiki/Glossary#workflow) are returned to the web application for organization and storage. These results (and the meta-data associated with them) are collected in [MongoDB](https://github.com/ikinsella/squall/wiki/Glossary#mongodb) (a document based database) where they are easily accesible to the user for exploration, analysis, and visualization via any number of extensions.
+
+# Use Case
+
+Squall is a web application created to facilitate use of the [HTCondor](https://github.com/ikinsella/squall/wiki/Glossary#htcondor) job scheduler for [workflows](https://github.com/ikinsella/squall/wiki/Glossary#workflow) consisting of [parameter](https://github.com/ikinsella/squall/wiki/Glossary#parameter) sweeps by easing the deployment of large batches of jobs and aggregating the output of these jobs in a database for analysis. The development of Squall was inspired by challenges faced by multi-variate pattern analysis research at the University of Wisconsin-Madison, but it can be applied by researchers in any domain employing similarly structured computational workflows (Biomedical Informatics, Optimization, ect.). 
+
+For more information on the [HTCondor](https://research.cs.wisc.edu/htcondor/) job scheduler and obtaining access to [High Throughput Computing](https://en.wikipedia.org/wiki/High-throughput_computing) resources, please see the [Center for High Throughput Computing](http://chtc.cs.wisc.edu/) (CHTC) and [Open Science Grid](http://www.opensciencegrid.org/) (OSG) websites.
 
 # A Typical Workflow
 
@@ -47,9 +53,3 @@ The following image depicts a typical [workflow](https://github.com/ikinsella/sq
 Name.json) and submit it to the web application where it is stored in a [Database](https://github.com/ikinsella/squall/wiki/Glossary#mongodb) for later analysis.
 
 **For a more detailed explanation of this process, please see our [usage instructions](https://github.com/ikinsella/squall/wiki/Usage-Instructions) page.** 
-
-# Use Case
-
-Squall is a web application created to facilitate use of the [HTCondor](https://github.com/ikinsella/squall/wiki/Glossary#htcondor) job scheduler for [workflows](https://github.com/ikinsella/squall/wiki/Glossary#workflow) consisting of [parameter](https://github.com/ikinsella/squall/wiki/Glossary#parameter) sweeps by easing the deployment of large batches of jobs and aggregating the output of these jobs in a database for analysis. The development of Squall was inspired by challenges faced by multi-variate pattern analysis research at the University of Wisconsin-Madison, but it can be applied by researchers in any domain employing similarly structured computational workflows (Biomedical Informatics, Optimization, ect.). 
-
-For more information on the [HTCondor](https://research.cs.wisc.edu/htcondor/) job scheduler and obtaining access to [High Throughput Computing](https://en.wikipedia.org/wiki/High-throughput_computing) resources, please see the [Center for High Throughput Computing](http://chtc.cs.wisc.edu/) (CHTC) and [Open Science Grid](http://www.opensciencegrid.org/) (OSG) websites.
