@@ -27,10 +27,4 @@ If you are a UW-Madison affiliated researcher or an external collaborator with a
 
 If you are not a UW-Madison affiliated researcher or collaborator, the Open Science Grid(OSG) facilitates research in the US by providing access to distributed computing resources. The OSG pools resources from across 100's of national labs and compus' and welcomes newcomers who have need for additional computing resources. Information about the organization can be found [here](http://www.opensciencegrid.org/) and information about how to join can be found [here](http://osgconnect.net/).
 
-### What is a batch?
-A batch is a a group of jobs in an experiment. These jobs utilize an algorithm, with variations in the jobs coming from varying algorithm parameter values.
-
-### What are jobs?
-From the HTCondor [site](https://research.cs.wisc.edu/htcondor/quick-start.html): "Each job has an associated submit description file. This plain text file contains a set of line-oriented commands that describe the environment of the job as it runs."
-
 You can view other terminology in our [glossary](https://github.com/ikinsella/squall/wiki/Glossary).
