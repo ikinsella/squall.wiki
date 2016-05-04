@@ -2,9 +2,12 @@ A glossary of terms useful for understanding Squall, its framework, and its depe
 
 ### Terms
 
-**Algorithm** - the analysis you want to run <br />
+####Algorithm
+The analysis you want to run <br />
 
-**Batch** - a group of jobs <br />
+**Batch** - a group of [Jobs](# Job) <br />
+
+**DAG** - A directed acyclic graph (DAG) is used used to represent the progression of Jobs within a Workflow. A DAG file refers to a structured file used to submit a Batch of Jobs to HTCondor's Directed Acyclic Graph Manager (DAGMan) meta-scheduler. More information about DAGman and DAGs can be found in HTCondor's official [documentation](http://research.cs.wisc.edu/htcondor/manual/v7.8/2_10DAGMan_Applications.html).
 
 **Data Collections** - contains multiple data sets <br />
 
@@ -20,7 +23,8 @@ A glossary of terms useful for understanding Squall, its framework, and its depe
 
 **Implementation** - the code necessary to run the specified algorithm <br />
 
-**Job** - a single independent operation on HTCondor <br />
+####Job
+A single independent operation on HTCondor <br />
 
 **MongoDB** - open-source, noSQL, document database <sup>4</sup><br />
 
