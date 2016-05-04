@@ -20,14 +20,11 @@ An organizational entity...contains multiple [Data Sets](#data-set) <br />
 #### Data Set
 Data files transported to execute node... <br />
 
-#### Data Wrangling
-Is this even neccessary? <br />
-
 #### Execute Node
 A machine in an [HTCondor](#htcondor) resource pool where computation is actually performed. Interaction with the execute node is handled entirely by the job scheduler and note the user (with the exception of [interactive jobs](#interactive-job)).
 
 #### Flask
-Python web application framework <sup>1</sup> <br />
+Python web application framework <sup>1</sup> <br />. [Official Website](http://flask.pocoo.org/)
 
 #### HTCondor
 [Link](https://research.cs.wisc.edu/htcondor/description.html) A High Throughput Computing software system used by the  for computationally intensive jobs, includes job queueing mechanism, scheduling policy, priority scheme, resource monitoring, and resource management <sup>2</sup>  <br />
