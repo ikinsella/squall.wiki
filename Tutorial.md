@@ -27,7 +27,7 @@ Now add a new implementation. Add a name and description as above.  Also add the
 
 `http://proxy.chtc.wisc.edu/SQUID/r2014b.tar.gz`
 `http://proxy.chtc.wisc.edu/SQUID/username/libXmu_libXt.el6.x86_64.tgz`
-`http://proxy.chtc.wisc.edu/SQUID/ikinsella/MatFib.tar.gz`
+`http://proxy.chtc.wisc.edu/SQUID/username/MatFib.tar.gz`
 
 In this example `r2014b.tar.gz` is the entire MATLAB runtime, which needs to be sent along with your HTCondor job because it is not guaranteed that the computer will have MATLAB so we need to include it in our package. `libXmu_libXt.el6.x86_64.tgz` is a series of libraries designed to make the jobs run more efficiently, this file is **not** technically necessary. Lastly `MatFib.tar.gz` is the code we would like to run. This tarball contains both the setup script for our MATLAB environment and our pre-compiled MATLAB binaries for our given implementation. 
 
