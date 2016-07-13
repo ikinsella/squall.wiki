@@ -32,9 +32,11 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 <br />`make deps`
 4. Activate the virtual environment 
 <br />`source env/bin/activate`
-5. Open a new terminal and run the servers
+5. Open a new terminal and run the mongo server
+<br />`mongod`
+6. Open a new terminal and run the flask server
 <br />`python manage.py createdb` (first time only)
-<br />`python manage.py mongoserv`
+<br />`python manage.py runserver`
 7. Open Chrome and navigate to localhost (http://127.0.0.1:5000/)
 
 # Logging in and Creating a User
