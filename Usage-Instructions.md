@@ -25,11 +25,11 @@ This page provides instructions on how to use Squall to create HTCondor batches,
 <br />`cd squall/flaskapp/`
 3. Make the python virtual environment
 <br />a. If you do not have pip & virtualenv installed:
-<br /><br />`make env`
+<br />`make env`
 <br />b. If you already have pip & virtualenv installed:
-<br /><br />`virtualenv env`
-<br /><br />`source env/bin/activate`
-<br /><br />`make deps`
+<br />`virtualenv env`
+<br />`source env/bin/activate`
+<br />`make deps`
 4. Activate the virtual environment 
 <br />`source env/bin/activate`
 5. Open a new terminal and run MongoDB server
